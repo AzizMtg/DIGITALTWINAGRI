@@ -13,6 +13,7 @@ Chaque document existe en Markdown (dossier `md/`) et en PDF (dossier `pdf/`).
 | [Juridique](Juridique.md) | Réglementation des drones, contrats, assurances, vente aux structures, données |
 | [Gestion de projet](Gestion%20de%20projet.md) | Équipe, intervenants, dates, demandes des profs, répartition, ce qui reste à faire |
 | [Éthique et environnement](Ethique%20et%20environnement.md) | Le volet transversal à intégrer partout |
+| [Politique SAV](Politique%20SAV.md) | Le service après-vente : engagements, accompagnement, contact, réclamations, données, et ce qui reste à décider |
 | [Outils et prototype](Outils%20et%20prototype.md) | Les fichiers HTML du dépôt : ce qu'ils montrent, comment s'en servir, comment le calcul fonctionne |
 
 ## Le projet en une phrase (état au 25/11/2026)
