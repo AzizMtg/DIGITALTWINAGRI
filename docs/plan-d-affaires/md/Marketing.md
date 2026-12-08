@@ -240,10 +240,10 @@ Le détail des offres et de leur historique est dans [Finance](Finance.md).
 
 ## 6. Les 4P appliqués à AgriTwin
 
-- **Produit** : vol, analyse et jumeau numérique, plus l'option capteurs. Le coaching et la
-  sensibilisation au climat sont inclus dans l'abonnement, pas vendus à part, pour ne pas diluer
-  l'offre devant le jury.
-- **Prix** : 60 €/ha/an, contre 15 €/ha par vol chez un prestataire et 12 à 16 €/ha pour le
+- **Produit** : vol, analyse et jumeau numérique ; l'abonnement inclut la veille et la prise en
+  main. Deux options payantes en plus : les capteurs et le coaching (décision d'équipe du 08/12/2026).
+- **Prix** : 60 €/ha/an, contre environ 7,5 €/ha par vol chez un prestataire (15 €/ha pour deux
+  survols, Terre-net 2014) et 12 à 16 €/ha pour le
   satellite.
 - **Distribution** : vente directe aux coopératives et aux CUMA ; syndicats et chambres comme
   prescripteurs.
