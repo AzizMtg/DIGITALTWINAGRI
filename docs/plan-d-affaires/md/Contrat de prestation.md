@@ -5,7 +5,7 @@ groupement d'agriculteurs). Il reprend les choix du dossier ([Stratégie](Strate
 [Juridique](Juridique.md), [Marketing](Marketing.md), [Politique SAV](Politique%20SAV.md)).
 
 Conventions :
-- **[À compléter]** : information propre au client ou à la société, à remplir à la signature.
+- **........** : information propre au client ou à la société, à remplir à la signature.
 - Les valeurs de service (délais, vols garantis, plafonds, durées) ont été validées par l'équipe le
   09/12/2026 ([fiche de validation](Fiche%20de%20validation%20-%20contrat%20et%20SAV.md)).
 
@@ -18,16 +18,16 @@ Retour à l'[accueil du dossier](README.md).
 
 ## Entre les soussignés
 
-**AgriTwin**, société par actions simplifiée au capital de [À compléter] €, immatriculée au RCS de
-Limoges sous le numéro [À compléter], dont le siège est [À compléter], représentée par
-[À compléter], en qualité de président,
+**AgriTwin**, société par actions simplifiée au capital de .................... €, immatriculée au RCS de
+Limoges sous le numéro ...................., dont le siège est ...................., représentée par
+...................., en qualité de président,
 ci-après « **le Prestataire** » ;
 
 et
 
-**[À compléter : nom de la structure]**, [forme juridique : société coopérative agricole, CUMA…],
-immatriculée sous le numéro [À compléter], dont le siège est [À compléter], représentée par
-[À compléter], en qualité de [À compléter], dûment habilité,
+**....................** (nom de la structure), .................... (forme juridique : société coopérative agricole, CUMA…),
+immatriculée sous le numéro ...................., dont le siège est ...................., représentée par
+...................., en qualité de ...................., dûment habilité,
 ci-après « **le Client** » ;
 
 ensemble « les Parties ».
@@ -104,7 +104,7 @@ Les conditions générales d'achat du Client ne s'appliquent pas, sauf accord é
 
 ## Article 4 - Durée
 
-Le contrat prend effet le [À compléter] pour une durée ferme de **12 mois**.
+Le contrat prend effet le .................... pour une durée ferme de **12 mois**.
 
 Il est ensuite renouvelé par tacite reconduction pour des périodes de 12 mois, sauf dénonciation
 par l'une des Parties par lettre recommandée avec accusé de réception (ou courrier électronique
@@ -169,7 +169,7 @@ ou non les recommandations.
 
 ### 6.3 Support
 
-Canaux : [À compléter : adresse e-mail du support], [À compléter : téléphone], formulaire dans
+Canaux : e-mail ...................., téléphone ...................., formulaire dans
 l'Application. Horaires : jours ouvrés de 8 h à 18 h, samedi de 8 h à 12 h pendant la
 saison de vol.
 
@@ -361,7 +361,7 @@ révéler de données de ferme, sauf refus écrit du Client.
 Une chambre d'agriculture est un établissement public : elle achète par la commande publique.
 Le présent modèle sert alors de base à l'offre, mais ce sont les documents du marché (cahier des
 clauses administratives) qui s'appliquent. Le délai de paiement est celui du Code de la commande
-publique ([À compléter : à vérifier, en principe 30 jours]).
+publique : .................... jours (en principe 30 jours, à vérifier).
 
 ## Article 23 - Droit applicable et litiges
 
@@ -377,7 +377,7 @@ Code de procédure civile).
 
 ---
 
-Fait à [À compléter], le [À compléter], en deux exemplaires originaux.
+Fait à ...................., le ...................., en deux exemplaires originaux.
 
 | Pour AgriTwin | Pour le Client |
 |---|---|
@@ -390,15 +390,15 @@ Fait à [À compléter], le [À compléter], en deux exemplaires originaux.
 
 | Rubrique | Contenu |
 |---|---|
-| Exploitant | Nom, raison sociale, SIRET, adresse, téléphone, e-mail : [À compléter] |
-| Parcelles suivies | Références cadastrales ou îlots PAC, cultures, surface (ha) : [À compléter] |
-| Surface totale suivie | [À compléter] ha |
-| Points de décollage autorisés | [À compléter] |
-| Zones sensibles | Animaux, lignes électriques, habitations, zones réglementées : [À compléter] |
+| Exploitant | Nom, raison sociale, SIRET, adresse, téléphone, e-mail : .................... |
+| Parcelles suivies | Références cadastrales ou îlots PAC, cultures, surface (ha) : .................... |
+| Surface totale suivie | .................... ha |
+| Points de décollage autorisés | .................... |
+| Zones sensibles | Animaux, lignes électriques, habitations, zones réglementées : .................... |
 | Options | Capteurs de sol (oui / non), coaching (oui / non) |
-| Accès du Client aux données | Aucune / agrégées / complètes : [À compléter] |
+| Accès du Client aux données | Aucune / agrégées / complètes : .................... |
 | Utilisation anonyme pour améliorer les modèles | J'accepte / je refuse |
-| Date de début du suivi | [À compléter] |
+| Date de début du suivi | .................... |
 
 Signatures : l'Exploitant (autorisation de survol et choix sur ses données), le Client.
 
@@ -412,7 +412,7 @@ Option, fermes concernées, surface, prix HT, date de début, signature du Clien
 Exploitants et conseillers), finalité (exécution du Service), obligations du sous-traitant
 (confidentialité, sécurité, aide au Client pour les droits des personnes, notification des
 violations sous 48 h, sort des données en fin de contrat), liste des sous-traitants ultérieurs
-(hébergeur : [À compléter]), lieu d'hébergement (Union européenne).
+(hébergeur : ....................), lieu d'hébergement (Union européenne).
 
 ## Annexe 4 - Politique de SAV
 
