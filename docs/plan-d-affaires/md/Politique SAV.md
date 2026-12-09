@@ -194,7 +194,10 @@ licence : piste abandonnée.)
 - restitution en fin de contrat **sous 30 jours** après la demande, en GeoTIFF et CSV, puis
   suppression ;
 - hébergement dans l'**Union européenne** ;
-- adhésion au code de conduite **Data-Agri**.
+- adhésion à la charte **Data-Agri** : accord **exprès** de l'agriculteur avant tout usage de ses
+  données pour améliorer les modèles (case à cocher), retrait possible à tout moment ;
+- sécurité : échanges et sauvegardes chiffrés, sauvegarde quotidienne, violation de données
+  notifiée sous 48 h.
 
 ## 9. Contrat, facturation et fin de contrat
 
@@ -212,6 +215,9 @@ licence : piste abandonnée.)
 - 12 mois ferme, **reconduction tacite**, préavis de **3 mois** ;
 - ajout d'une ferme à tout moment, facturée au prorata ; retrait à l'échéance, ou en cours d'année
   en cas de cessation d'activité ou de vente des parcelles ;
+- l'agriculteur peut arrêter la collecte de ses données à tout moment (charte Data-Agri) : les vols
+  cessent sous 7 jours, et la structure reste facturée jusqu'à l'échéance sauf si elle inscrit une
+  autre ferme de surface au moins égale ;
 - résiliation pour manquement après une mise en demeure restée sans effet 30 jours ;
 - avoir de 1/15 du prix annuel par vol manquant sous les 12 vols garantis (section 2).
 
