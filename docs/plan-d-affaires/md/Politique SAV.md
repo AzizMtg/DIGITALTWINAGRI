@@ -1,6 +1,7 @@
 # Politique de service après-vente (SAV) d'AgriTwin
 
-Version de travail du 08/12/2026. Ce document dit ce que nous faisons après la signature d'une
+Version du 09/12/2026 : les engagements chiffrés ont été validés par l'équipe le 09/12/2026
+([fiche de validation](Fiche%20de%20validation%20-%20contrat%20et%20SAV.md)) et repris dans le [Contrat de prestation](Contrat%20de%20prestation.md). Ce document dit ce que nous faisons après la signature d'une
 structure cliente pour que le service tienne ses promesses, et comment un client ou un agriculteur
 nous signale un problème. Il s'appuie sur les choix déjà faits dans ce dossier ; chaque section cite
 le fichier d'où viennent les éléments.
@@ -67,13 +68,15 @@ Source des rôles : [Marketing](Marketing.md), section 3.
 | Panne de drone | Un drone de secours dès l'année 1 ; assurance casse (DJI Care) | [Stratégie](Strategie.md), section 7 |
 | Pointe d'activité | En avril (mois le plus chargé), vols certains samedis, récupérés l'hiver | [Stratégie](Strategie.md), section 4 |
 
-**[À compléter]**
-- Délai maximal pour rattraper un vol reporté (météo ou panne) : par exemple « dans les N jours
-  ouvrés ».
-- Nombre minimal de vols garantis par saison, et ce qui se passe s'il n'est pas atteint (avoir,
-  remise, vol supplémentaire, rien).
-- Comment l'agriculteur est prévenu d'un vol prévu, reporté ou annulé (application, SMS, appel)
-  et combien de temps avant.
+**Engagements validés (09/12/2026)** :
+- vol reporté (météo, interdiction de vol) : rattrapé au premier jour volable, dans les **7 jours
+  ouvrés** au plus ;
+- vol manqué par notre faute (panne, absence de télépilote) : rattrapé dans les **3 jours ouvrés**
+  qui suivent le premier jour volable ;
+- **12 vols garantis sur 15** par ferme et par saison ; en dessous, et si l'écart vient de nous,
+  avoir de 1/15 du prix annuel de la ferme par vol manquant (la météo ne donne pas droit à avoir) ;
+- l'agriculteur est prévenu de chaque vol prévu, reporté ou annulé par l'application et par
+  **SMS, 24 h avant**.
 
 ### Les résultats dans l'application
 
@@ -82,9 +85,9 @@ Source des rôles : [Marketing](Marketing.md), section 3.
   **estimé** (modèle) ou **simulé** ([Outils et prototype](Outils%20et%20prototype.md), section 1).
 - L'agriculteur peut valider ou écarter une recommandation (prototype).
 
-**[À compléter]**
-- Délai entre un vol et la mise à jour du jumeau et des alertes.
-- Disponibilité visée de l'application (taux, plages de maintenance).
+**Engagements validés** : jumeau et alertes mis à jour **72 h au plus** après chaque vol ;
+application disponible **99 % du temps en saison, 97 % hors saison**, hors maintenance annoncée
+48 h à l'avance.
 
 ## 3. Accompagnement tout au long de l'année
 
@@ -96,17 +99,19 @@ Le calendrier du SAV suit l'année type du dossier ([Stratégie](Strategie.md), 
 | Démarrage | Prise en main de l'application par le conseiller technique et les agriculteurs (incluse) |
 | Mars à septembre | Vols toutes les deux semaines, alertes et recommandations, réponses aux questions |
 | Juillet à septembre | Fin des vols sur les céréales : on apprend à l'agriculteur à utiliser l'application seul |
-| Octobre à février | **Bilan de campagne** avec chaque structure, formation des techniciens des structures, veille, entretien des drones |
+| Octobre à février | **Bilan de campagne** avec chaque structure, formation de l'équipe, veille, entretien des drones |
 
-La formation des techniciens des structures est vendue **avec la licence du logiciel, jamais
-seule**, pour que les structures ne puissent pas se passer de nous ([Juridique](Juridique.md),
-section 7).
+**Décision du 09/12/2026** : nous ne vendons pas de formation aux techniciens des structures et
+n'embauchons pas de technicien ; l'équipe se forme elle-même. La prise en main reste incluse dans
+l'abonnement. ([Juridique](Juridique.md), section 7, proposait de vendre cette formation avec la
+licence : piste abandonnée.)
 
-**[À compléter]**
-- Contenu et durée de la prise en main (nombre de séances, sur place ou à distance).
-- Contenu du bilan de campagne et format remis à la structure.
-- Contenu exact de l'option coaching (fréquence, durée, sur place ou en visio) : le prévisionnel
-  suppose un rendez-vous par mois et une visite sur deux en visio, à confirmer.
+**Validé (09/12/2026)** :
+- prise en main : **1 séance de 2 h sur place par structure**, puis **1 séance de 1 h en visio par
+  ferme** ;
+- bilan de campagne : vols réalisés dans les délais, principales alertes, délai de réponse du SAV,
+  disponibilité de l'application, satisfaction de la structure ;
+- coaching (option, 20 €/ha/an) : **un rendez-vous par mois, un sur deux en visio**.
 
 > Attention : [Stratégie](Strategie.md) (24/11) dit encore que l'accompagnement est inclus dans
 > l'abonnement. La décision du 08/12/2026 en fait une option payante ; la stratégie est à mettre à
@@ -118,25 +123,28 @@ section 7).
   données ([Finance](Finance.md), liste des coûts).
 - Dans le prévisionnel, AgriTwin achète les sondes : elles restent donc notre matériel.
 
-**[À compléter]**
-- Qui installe, entretient et remplace une sonde en panne, et dans quel délai.
-- Garantie du fabricant et ce qui se passe en cas de casse par l'agriculteur (par exemple lors des
-  travaux du sol).
-- Reprise des sondes à la fin du contrat.
+**Validé (09/12/2026)** :
+- nous installons et entretenons les sondes, et remplaçons une sonde en panne sous **10 jours
+  ouvrés** ;
+- une sonde cassée par l'agriculteur est facturée **350 € HT** à la structure, sauf si le balisage
+  prévu a été respecté ;
+- les sondes sont reprises dans les 30 jours qui suivent la fin du contrat ou de l'option.
+
+**[À compléter]** : conditions de la garantie du fabricant (Weenat).
 
 ## 5. Comment nous contacter
 
-**[À compléter]** : aucun canal n'est encore défini dans le dossier.
-- Canaux : adresse e-mail du support, téléphone, formulaire dans l'application.
-- Horaires, en saison de vol et hors saison.
-- Interlocuteur de chaque structure (un référent AgriTwin par structure ?).
-- Délais de réponse visés, par exemple :
+- **Canaux** : e-mail du support, téléphone, formulaire dans l'application. Adresse et numéro
+  **[À compléter]** à la création de la société.
+- **Horaires** : jours ouvrés de 8 h à 18 h ; en saison de vol, aussi le samedi de 8 h à 12 h.
+- **Interlocuteur** : chaque structure désigne un référent (son conseiller technique) ; côté
+  AgriTwin, le responsable du SAV.
 
 | Niveau | Exemple | Délai de première réponse | Délai de résolution |
 |---|---|---|---|
-| Urgent | Alerte manifestement fausse sur une décision de traitement imminente | [À compléter] | [À compléter] |
-| Important | Vol manqué, application inaccessible | [À compléter] | [À compléter] |
-| Normal | Question d'utilisation, demande de bilan | [À compléter] | [À compléter] |
+| Urgent | Alerte manifestement fausse sur une décision de traitement imminente | 4 h ouvrées | 1 jour ouvré |
+| Important | Vol manqué, application inaccessible | 1 jour ouvré | 3 jours ouvrés |
+| Normal | Question d'utilisation, demande de bilan | 2 jours ouvrés | 5 jours ouvrés |
 
 ## 6. Traitement d'un problème
 
@@ -145,16 +153,16 @@ section 7).
 2. **Qualification** : nous classons le problème (vol, donnée, application, capteur, facture) et
    son niveau d'urgence.
 3. **Action** :
-   - vol manqué : reprogrammation dans la tournée suivante ou un samedi de pointe ;
-   - panne de drone : passage sur le drone de secours ;
-   - recommandation contestée : revue de l'analyse et des données (mesurées, estimées ou
-     simulées), explication à l'agriculteur ; l'agriculteur reste libre de sa décision ;
-   - problème de facture : traité avec la structure, jamais avec l'agriculteur.
+
+    - vol manqué : reprogrammation dans la tournée suivante ou un samedi de pointe ;
+    - panne de drone : passage sur le drone de secours ;
+    - recommandation contestée : revue de l'analyse et des données (mesurées, estimées ou
+      simulées), explication à l'agriculteur ; l'agriculteur reste libre de sa décision ;
+    - problème de facture : traité avec la structure, jamais avec l'agriculteur.
 4. **Clôture** : réponse écrite au demandeur, puis trace dans le bilan de campagne de la structure.
 
-**[À compléter]**
-- Outil de suivi des demandes (tableur, logiciel de tickets).
-- Qui, parmi les six associés, est responsable du SAV.
+**Validé (09/12/2026)** : **Matthéo est responsable du SAV** ; les demandes sont suivies dans un
+**tableur partagé** la première année.
 
 ## 7. Réclamations, responsabilité et assurances
 
@@ -166,10 +174,14 @@ section 7).
 - **Répartition des responsabilités** : elle s'organise dans le contrat entre donneur d'ordre,
   exploitant et télépilote ([Juridique](Juridique.md), section 3).
 
-**[À compléter]**
-- Procédure de réclamation formelle (à qui l'adresser, par écrit, délai de réponse).
-- Plafond de responsabilité et exclusions écrits dans le contrat-cadre.
-- Recours en cas de désaccord : médiation ou tribunal compétent. Si un agriculteur peut être
+**Validé (09/12/2026)** :
+- réclamation formelle : **par écrit au responsable du SAV**, réponse écrite **sous 15 jours** ;
+- responsabilité plafonnée au **montant HT payé sur les 12 derniers mois**, sauf dommages causés
+  par le drone au sol (article 12 du contrat) ;
+- désaccord : 30 jours de recherche d'une solution amiable, éventuellement avec un médiateur, puis
+  tribunaux de Limoges (article 23 du contrat).
+
+**À vérifier** : recours en cas de désaccord avec un agriculteur. Si un agriculteur peut être
   assimilé à un consommateur (question encore ouverte, [Juridique](Juridique.md), section 3), un
   médiateur de la consommation devient obligatoire.
 
@@ -181,10 +193,12 @@ section 7).
 - Données personnelles : **RGPD**, avec un contrat de traitement signé avec la structure.
 - Le SAV répond aux demandes de l'agriculteur sur ses données : accès, correction, suppression.
 
-**[À compléter]**
-- Durée de conservation des images et du jumeau numérique.
-- Format et délai de restitution des données à la fin du contrat.
-- Adhésion au code de conduite Data-Agri (à vérifier).
+**Validé (09/12/2026)** :
+- conservation : images brutes **3 ans** ; jumeau numérique pendant le contrat puis **1 an** ;
+- restitution en fin de contrat **sous 30 jours** après la demande, en GeoTIFF et CSV, puis
+  suppression ;
+- hébergement dans l'**Union européenne** ;
+- adhésion au code de conduite **Data-Agri**.
 
 ## 9. Contrat, facturation et fin de contrat
 
@@ -198,32 +212,26 @@ section 7).
 - **CGV** entre professionnels : barème, réductions, conditions de règlement, pénalités de retard et
   indemnité de recouvrement (Code de commerce, L441-1).
 
-**[À compléter]**
-- Ajout ou retrait d'une ferme en cours d'année (prorata ?).
-- Conditions de résiliation et préavis.
-- Renouvellement du contrat (tacite ou non).
-- Remise ou avoir en cas de vols non réalisés (voir section 2).
+**Validé (09/12/2026)**, détail dans le [Contrat de prestation](Contrat%20de%20prestation.md) :
+- 12 mois ferme, **reconduction tacite**, préavis de **3 mois** ;
+- ajout d'une ferme à tout moment, facturée au prorata ; retrait à l'échéance, ou en cours d'année
+  en cas de cessation d'activité ou de vente des parcelles ;
+- résiliation pour manquement après une mise en demeure restée sans effet 30 jours ;
+- avoir de 1/15 du prix annuel par vol manquant sous les 12 vols garantis (section 2).
 
 ## 10. Mesurer la qualité du SAV
 
-**[À compléter]** : aucun indicateur n'est encore fixé. Pistes cohérentes avec le service :
+**Validé (09/12/2026)** : ces indicateurs figurent dans le bilan de campagne de chaque structure.
 - part des vols réalisés dans les délais sur la saison ;
 - délai moyen de première réponse ;
 - satisfaction des structures au bilan de campagne ;
 - taux de renouvellement des contrats.
 
-## 11. Récapitulatif des points à compléter
+## 11. Ce qui reste à compléter
 
-| Sujet | Section |
-|---|---|
-| Délai de rattrapage d'un vol, nombre de vols garantis, compensation | 2 |
-| Prévenance des vols (canal, délai) | 2 |
-| Délai de mise à jour après un vol, disponibilité de l'application | 2 |
-| Contenu de la prise en main, du bilan et du coaching | 3 |
-| Installation, entretien, remplacement et reprise des sondes | 4 |
-| Canaux de contact, horaires, référent, délais de réponse | 5 |
-| Outil de suivi des demandes, responsable du SAV | 6 |
-| Procédure de réclamation, plafond de responsabilité, médiation | 7 |
-| Durée de conservation et restitution des données | 8 |
-| Changement de fermes, résiliation, renouvellement | 9 |
-| Indicateurs de qualité | 10 |
+| Sujet | Section | Quand |
+|---|---|---|
+| Adresse e-mail et téléphone du support | 5 | À la création de la société |
+| Garantie du fabricant des sondes | 4 | Avant la première commande de sondes |
+| Délai de paiement d'une chambre d'agriculture (commande publique) | 9 | À vérifier dans le Code de la commande publique |
+| Recours si l'agriculteur est assimilé à un consommateur | 7 | Question juridique ouverte |

@@ -1,12 +1,13 @@
 # Contrat-cadre de prestation de services AgriTwin
 
-Modèle de travail du 09/12/2026, entre AgriTwin et une structure cliente (coopérative, CUMA,
+Modèle de travail du 09/12/2026 (valeurs validées par l'équipe le 09/12/2026), entre AgriTwin et une structure cliente (coopérative, CUMA,
 groupement d'agriculteurs). Il reprend les choix du dossier ([Stratégie](Strategie.md),
 [Juridique](Juridique.md), [Marketing](Marketing.md), [Politique SAV](Politique%20SAV.md)).
 
 Conventions :
 - **[À compléter]** : information propre au client ou à la société, à remplir à la signature.
-- **[À valider]** : valeur proposée par nous pour que le contrat soit complet, à confirmer par l'équipe.
+- Les valeurs de service (délais, vols garantis, plafonds, durées) ont été validées par l'équipe le
+  09/12/2026 ([fiche de validation](Fiche%20de%20validation%20-%20contrat%20et%20SAV.md)).
 
 Ce modèle doit être relu par un juriste avant tout usage réel. Pour une **chambre d'agriculture**,
 il ne s'applique pas tel quel : c'est un marché public (voir l'article 22).
@@ -80,7 +81,7 @@ Les conditions générales d'achat du Client ne s'appliquent pas, sauf accord é
    résumé hebdomadaire. Chaque recommandation indique sa priorité, sa raison, les données utilisées
    et un niveau de confiance ; chaque valeur est étiquetée « mesurée », « estimée » ou « simulée ».
 4. **Prise en main** : formation du conseiller technique du Client et des Exploitants au démarrage,
-   [À valider : 1 séance de 2 h sur place par structure, puis 1 séance de 1 h en visio par ferme].
+   1 séance de 2 h sur place par structure, puis 1 séance de 1 h en visio par ferme.
 5. **Bilan de campagne** : remis au Client entre octobre et février, avec le nombre de vols
    réalisés, les principales alertes et les indicateurs de l'article 6.
 6. **Veille et mises à jour** de l'Application.
@@ -90,10 +91,8 @@ Les conditions générales d'achat du Client ne s'appliquent pas, sauf accord é
 
 - **Capteurs de sol** : trois sondes par ferme équipée, installées et entretenues par le
   Prestataire, avec la transmission de leurs données dans l'Application.
-- **Coaching** : accompagnement de l'Exploitant, [À valider : un rendez-vous par mois, un sur deux en
-  visio].
-- **Formation des techniciens du Client** : uniquement avec la licence de l'Application, jamais
-  seule.
+- **Coaching** : accompagnement de l'Exploitant, un rendez-vous par mois, un sur deux en
+  visio.
 
 ### 3.3 Ce que le Service ne comprend pas
 
@@ -109,7 +108,7 @@ Le contrat prend effet le [À compléter] pour une durée ferme de **12 mois**.
 
 Il est ensuite renouvelé par tacite reconduction pour des périodes de 12 mois, sauf dénonciation
 par l'une des Parties par lettre recommandée avec accusé de réception (ou courrier électronique
-avec accusé de réception) au moins **3 mois** avant la date d'échéance [À valider].
+avec accusé de réception) au moins **3 mois** avant la date d'échéance.
 
 Le Prestataire rappelle par écrit au Client, au moins un mois avant le début de ce préavis, la
 date d'échéance et la faculté de ne pas renouveler.
@@ -126,7 +125,7 @@ Le Prestataire s'engage à :
   hauteur de vol de 120 m au plus, vols de jour ;
 - maintenir au moins un **drone de secours** pour assurer la continuité du Service ;
 - prévenir l'Exploitant de chaque vol prévu, reporté ou annulé par l'Application et par SMS,
-  [À valider : au moins 24 h avant le vol] ;
+  au moins 24 h avant le vol ;
 - entrer sur les parcelles uniquement pour le décollage et l'atterrissage, aux endroits indiqués
   dans l'Annexe 1, et ne causer aucun dommage aux cultures ni aux animaux ;
 - souscrire et maintenir les assurances de l'article 12.
@@ -153,10 +152,10 @@ ou non les recommandations.
 
 - Un vol reporté pour une raison non imputable au Prestataire (météo, interdiction de vol,
   demande de l'Exploitant) est **rattrapé au premier jour volable suivant**, dans la limite de
-  [À valider : 7 jours ouvrés].
+  7 jours ouvrés.
 - Un vol manqué par la faute du Prestataire (panne, absence de télépilote) est rattrapé dans les
-  [À valider : 3 jours ouvrés] qui suivent le premier jour volable.
-- **Nombre minimal garanti** : [À valider : 12 vols par ferme et par saison]. En dessous, et si
+  3 jours ouvrés qui suivent le premier jour volable.
+- **Nombre minimal garanti** : 12 vols par ferme et par saison. En dessous, et si
   l'écart vient du Prestataire, le Client reçoit un avoir égal à 1/15 du prix annuel de
   l'abonnement de la ferme pour chaque vol manquant.
 - Les reports dus à la météo ne donnent lieu à aucun avoir : sur la saison, environ 58 % des jours
@@ -164,23 +163,26 @@ ou non les recommandations.
 
 ### 6.2 Résultats et Application
 
-- Mise à jour du jumeau numérique et des alertes : [À valider : 72 h au plus] après chaque vol.
-- Disponibilité de l'Application : [À valider : 99 % pendant la saison de vol, 97 % hors saison],
+- Mise à jour du jumeau numérique et des alertes : 72 h au plus après chaque vol.
+- Disponibilité de l'Application : 99 % pendant la saison de vol, 97 % hors saison,
   hors maintenance programmée annoncée 48 h à l'avance.
 
 ### 6.3 Support
 
 Canaux : [À compléter : adresse e-mail du support], [À compléter : téléphone], formulaire dans
-l'Application. Horaires : jours ouvrés de [À valider : 8 h à 18 h], samedi de 8 h à 12 h pendant la
+l'Application. Horaires : jours ouvrés de 8 h à 18 h, samedi de 8 h à 12 h pendant la
 saison de vol.
 
 | Niveau | Exemple | Première réponse | Résolution visée |
 |---|---|---|---|
-| Urgent | Alerte manifestement fausse avant une décision de traitement | [À valider : 4 h ouvrées] | [À valider : 1 jour ouvré] |
-| Important | Vol manqué, Application inaccessible | [À valider : 1 jour ouvré] | [À valider : 3 jours ouvrés] |
-| Normal | Question d'utilisation, demande de bilan | [À valider : 2 jours ouvrés] | [À valider : 5 jours ouvrés] |
+| Urgent | Alerte manifestement fausse avant une décision de traitement | 4 h ouvrées | 1 jour ouvré |
+| Important | Vol manqué, Application inaccessible | 1 jour ouvré | 3 jours ouvrés |
+| Normal | Question d'utilisation, demande de bilan | 2 jours ouvrés | 5 jours ouvrés |
 
 Les questions de contrat et de facturation sont traitées avec le Client, jamais avec l'Exploitant.
+
+**Réclamation formelle** : par écrit (lettre ou e-mail) au responsable du SAV du Prestataire, qui
+répond par écrit sous **15 jours**. Si la réponse ne convient pas, l'article 23 s'applique.
 
 ### 6.4 Indicateurs
 
@@ -194,7 +196,6 @@ première réponse, la disponibilité de l'Application et la satisfaction du Cli
 | Abonnement (article 3.1) | **60 € par hectare suivi et par an** |
 | Option capteurs de sol | 9 € par hectare équipé et par an |
 | Option coaching | 20 € par hectare et par an |
-| Formation des techniciens du Client (avec la licence) | [À valider] € la journée |
 
 Les prix s'entendent hors taxes ; la TVA en vigueur s'y ajoute.
 
@@ -250,12 +251,12 @@ sont ni exploitées ni conservées au-delà du traitement.
 
 ### 10.3 Conservation et restitution
 
-- Conservation des images brutes : [À valider : 3 ans] ; du jumeau numérique : pendant toute la
-  durée du contrat puis [À valider : 1 an].
+- Conservation des images brutes : 3 ans ; du jumeau numérique : pendant toute la
+  durée du contrat puis 1 an.
 - À la fin du contrat, chaque Exploitant peut obtenir ses données dans un format ouvert (images
-  GeoTIFF, tableaux CSV) dans un délai de [À valider : 30 jours] après sa demande. Elles sont
+  GeoTIFF, tableaux CSV) dans un délai de 30 jours après sa demande. Elles sont
   ensuite supprimées, sauf obligation légale de conservation.
-- Le Prestataire indique s'il adhère au code de conduite Data-Agri : [À compléter].
+- Le Prestataire adhère au code de conduite Data-Agri sur le partage des données agricoles.
 
 ## Article 11 - Propriété intellectuelle
 
@@ -278,7 +279,7 @@ Les rapports et bilans remis au Client peuvent être utilisés librement par lui
   recommandation marquée « estimée » ou « simulée » ou d'un niveau de confiance faible.
 - Hors faute lourde ou dolosive et hors dommages corporels, la responsabilité totale du
   Prestataire est **plafonnée au montant HT payé par le Client au cours des 12 derniers mois**
-  [À valider].
+ .
 - **Dommages causés par le drone au sol** : le Prestataire, exploitant du drone, en est responsable
   de plein droit (Code des transports, L6131-2) ; le plafond ci-dessus ne s'applique pas à ces
   dommages.
@@ -289,9 +290,9 @@ Les rapports et bilans remis au Client peuvent être utilisés librement par lui
 ## Article 13 - Capteurs de sol (option)
 
 - Les sondes restent la **propriété du Prestataire**. Il les installe, les entretient et remplace
-  une sonde en panne dans un délai de [À valider : 10 jours ouvrés].
+  une sonde en panne dans un délai de 10 jours ouvrés.
 - Une sonde détruite par l'Exploitant (travaux du sol, bétail) est remplacée aux frais du Client au
-  prix de [À valider : 350 € HT], sauf si l'Exploitant a respecté le balisage prévu.
+  prix de 350 € HT, sauf si l'Exploitant a respecté le balisage prévu.
 - À la fin du contrat ou de l'option, le Prestataire reprend les sondes dans les 30 jours.
 
 ## Article 14 - Sous-traitance
@@ -411,7 +412,7 @@ Option, fermes concernées, surface, prix HT, date de début, signature du Clien
 Exploitants et conseillers), finalité (exécution du Service), obligations du sous-traitant
 (confidentialité, sécurité, aide au Client pour les droits des personnes, notification des
 violations sous 48 h, sort des données en fin de contrat), liste des sous-traitants ultérieurs
-(hébergeur : [À compléter]), lieu d'hébergement ([À valider : Union européenne]).
+(hébergeur : [À compléter]), lieu d'hébergement (Union européenne).
 
 ## Annexe 4 - Politique de SAV
 
