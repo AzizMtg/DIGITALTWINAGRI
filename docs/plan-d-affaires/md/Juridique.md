@@ -110,7 +110,43 @@ saisonnier.
 **Conséquence** : le cœur d'AgriTwin (observer, analyser, recommander) est autorisé. Nous ne
 pulvérisons pas.
 
-## 5. Les assurances
+## 5. Responsabilités et assurances
+
+Le schéma de la prof de juridique distingue la responsabilité **civile** (réparer un dommage) et
+la responsabilité **pénale** (être puni pour une infraction), puis les assurances et les clauses
+qui limitent la responsabilité.
+
+### 5.1 Responsabilité civile
+
+- **Envers le client** (contractuelle) : obligation de moyens, plafond égal au montant payé sur les
+  12 derniers mois, pas de dommages indirects ([Contrat de prestation](Contrat%20de%20prestation.md),
+  article 12). Ce plafond ne joue pas en cas de faute lourde ou de dol.
+- **Envers les tiers** : l'exploitant du drone est responsable de plein droit des dommages causés
+  au sol (Code des transports, L6131-2), même sans faute.
+
+### 5.2 Responsabilité pénale
+
+Une société peut être poursuivie pénalement, en plus de la personne qui a agi (Code pénal,
+article 121-2) ; son amende peut aller jusqu'à cinq fois celle d'une personne physique
+(article 131-38). Les risques qui concernent AgriTwin :
+
+| Risque | Infraction | Peine encourue (personne physique) | Ce que nous faisons |
+|---|---|---|---|
+| Survol d'une zone interdite (aéroport, site sensible, ZICAD) | Code des transports, L6232-12 | 6 mois et 15 000 € par négligence ; 1 an et 45 000 € si volontaire ; confiscation du drone (L6232-13) | Préparation de chaque vol sur la carte officielle des zones, télépilotes certifiés |
+| Image d'une personne dans un lieu privé (jardin, cour de ferme) | Code pénal, 226-1 (atteinte à la vie privée) | 1 an et 45 000 € | Prises de vue limitées aux parcelles, aucune image de personne exploitée ni diffusée |
+| Collecte illicite de données personnelles | Code pénal, 226-18 | 5 ans et 300 000 € | Accord de traitement RGPD, notice, consentement de l'agriculteur |
+| Chute du drone qui blesse quelqu'un | Code pénal : blessures involontaires (222-19 et suivants), mise en danger d'autrui (223-1) | Selon la gravité | Hauteur de 120 m au plus, distance des personnes, drone de secours, entretien |
+| Conseil sur les produits phytosanitaires sans agrément | Code rural, L254-12 | 6 mois et 15 000 € | Nos recommandations restent une aide à la décision (zones à observer, besoins de la culture) ; elles ne prescrivent ni produit ni dose. Un conseil phytosanitaire passe par un conseiller agréé |
+| Promettre des résultats faux (rendement, gain sur l'azote) | Code de la consommation, L132-2 (pratique commerciale trompeuse) | 2 ans et 300 000 € | Aucune garantie de rendement, valeurs étiquetées « mesurée », « estimée » ou « simulée » |
+
+Une assurance ne couvre **jamais** une amende pénale : seule la prévention protège (préparation
+de chaque vol, carnet de vol, formation des télépilotes).
+
+**Point de vigilance** : la frontière entre « aide à la décision » et « conseil phytosanitaire »
+est la plus sensible pour notre modèle. Si une recommandation finit par dire « traiter ici avec tel
+produit », il faut l'agrément ou un partenaire agréé (chambre d'agriculture, coopérative).
+
+### 5.3 Les assurances
 
 | Assurance | Statut |
 |---|---|
@@ -162,6 +198,10 @@ C'est ce poids réglementaire qui a fait écarter la plateforme de financement.
 - service-public.fr F36 (CDD) ; travail-emploi.gouv.fr (CDD, CDI).
 - economie.gouv.fr : CGV entre professionnels ; obligation de mutuelle d'entreprise.
 - Légifrance : Code de commerce L441-1 ; Code des transports L6131-2.
+- Responsabilité pénale (09/12/2026) : loi 2016-1428 sur la sécurité des drones civils (L6232-12 et
+  L6232-13 du Code des transports), Code pénal 226-1 et 226-18, Code rural L254-12 (tableau des
+  sanctions de la DRAAF Centre-Val de Loire), Code de la consommation L132-2. Montants à vérifier
+  sur Légifrance avant de les citer à l'oral.
 - ecologie.gouv.fr : exploitation des drones en catégorie spécifique ; fiche « Assurances et
   responsabilités » (2017).
 - agriculture.gouv.fr : pulvérisation par voie aérienne ; assemblee-nationale.fr : loi sur les

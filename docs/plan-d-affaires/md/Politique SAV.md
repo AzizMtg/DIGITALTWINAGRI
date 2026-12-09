@@ -224,6 +224,8 @@ licence : piste abandonnée.)
 ## 10. Mesurer la qualité du SAV
 
 **Validé (09/12/2026)** : ces indicateurs figurent dans le bilan de campagne de chaque structure.
+Ils sont relus chaque hiver par l'équipe pour faire évoluer le service : voir la
+[Charte éthique](Charte%20ethique.md), engagement 10.
 - part des vols réalisés dans les délais sur la saison ;
 - délai moyen de première réponse ;
 - satisfaction des structures au bilan de campagne ;
