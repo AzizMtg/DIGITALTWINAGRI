@@ -113,10 +113,6 @@ licence : piste abandonnée.)
   disponibilité de l'application, satisfaction de la structure ;
 - coaching (option, 20 €/ha/an) : **un rendez-vous par mois, un sur deux en visio**.
 
-> Attention : [Stratégie](Strategie.md) (24/11) dit encore que l'accompagnement est inclus dans
-> l'abonnement. La décision du 08/12/2026 en fait une option payante ; la stratégie est à mettre à
-> jour.
-
 ## 4. Les capteurs de sol (option)
 
 - Sondes de type Weenat, trois par ferme équipée, environ 350 € la sonde, avec un abonnement aux

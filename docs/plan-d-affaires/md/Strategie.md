@@ -72,9 +72,12 @@ Retour à l'[accueil du dossier](README.md).
 
 - Une formule ponctuelle (8 puis 10 €/ha par analyse) était envisagée. Elle est devenue une
   **analyse d'essai offerte** à chaque nouvelle structure avant la signature.
-- Formation, veille, accompagnement et sensibilisation au climat sont inclus dans l'abonnement ou
-  vendus avec la licence du logiciel, jamais seuls. Raison : un trop grand catalogue dilue l'offre
-  devant le jury, et une formation vendue seule permettrait aux structures de se passer de nous.
+- La prise en main, la veille et la sensibilisation au climat sont incluses dans l'abonnement.
+  Le **coaching** de l'agriculteur est une **option payante** (20 €/ha/an, un rendez-vous par mois),
+  comme les capteurs de sol (décisions d'équipe du 08 et du 09/12/2026). Raison : garder une offre
+  courte devant le jury, et faire payer l'accompagnement suivi, qui coûte du temps.
+- Pas de formation vendue aux techniciens des structures (décision du 09/12/2026) : l'équipe se
+  forme elle-même, et une formation vendue permettrait aux structures de se passer de nous.
 - Pas de leasing de drone aux CUMA en année 1 : il leur faudrait leur propre télépilote certifié et
   nous perdrions notre valeur ajoutée. La piste reste ouverte pour l'année 3 ou 4.
 
@@ -122,7 +125,7 @@ Retour à l'[accueil du dossier](README.md).
 |---|---|
 | Mars à septembre | Vols toutes les deux semaines (pousse de l'herbe, azote, maladies, récolte) |
 | Juillet à septembre | Fin des vols sur les céréales ; on apprend à l'agriculteur à utiliser l'application seul |
-| Octobre à février | Bilans de campagne, formation des techniciens des structures, veille, prospection (Sommet de l'élevage en octobre), entretien des drones |
+| Octobre à février | Bilans de campagne, formation de l'équipe, veille, prospection (Sommet de l'élevage en octobre), entretien des drones |
 
 ## 6. Résultats attendus (version 5, scénario central)
 

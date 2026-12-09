@@ -133,8 +133,8 @@ pulvérisons pas.
 
 - **« Système de garantie »** : garantir un rendement relève de l'assurance, activité réglementée.
   À présenter comme un **partenariat avec un assureur**, jamais comme une garantie donnée par nous.
-- **Former les techniciens des syndicats** : ils pourraient ensuite se passer de nous. À vendre avec
-  la licence du logiciel, pas seule.
+- **Former les techniciens des syndicats** : ils pourraient ensuite se passer de nous. Piste
+  écartée le 09/12/2026 : nous ne vendons pas cette formation ; l'équipe se forme elle-même.
 
 ## 8. Annexe : le cadre légal de l'ancienne piste (plateforme de financement, 07/10)
 
