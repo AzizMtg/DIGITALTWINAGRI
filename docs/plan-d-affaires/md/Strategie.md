@@ -141,7 +141,7 @@ est expliqué dans [Finance](Finance.md).
 
 ## 7. Les risques et nos réponses
 
-Analyse refaite le 15/12/2026 sur deux tableaux (opérationnels et stratégiques), avec probabilité, impact, exposition et provisions : voir le [Plan de projet](Plan%20de%20projet.md). Le tableau ci-dessous en est le résumé de départ.
+Analyse refaite le 15/12/2026 selon la méthode du cours de gestion de projet : risques stratégiques notés de 1 à 4 (criticité P × I) et risques opérationnels en euros (exposition Pr × PP), avec le budget risque et les provisions : voir le [Plan de projet](Plan%20de%20projet.md). Le tableau ci-dessous en est le résumé de départ.
 
 | Risque | Réponse |
 |---|---|

@@ -1,9 +1,10 @@
-# Plan de projet : roadmap, WBS, CBS, risques et budget
+# Plan de projet : planning directeur, WBS, CBS, risques et budget
 
 Volet **gestion de projet et risques** du plan d'affaires. Il répond aux demandes du 09/12/2026 :
 une roadmap, un WBS, un CBS, une analyse des risques refaite sur deux tableaux et un budget.
-Il suit le plan du syllabus : acteurs, contenu, WBS et CBS, planning directeur, puis risques,
-exposition, plan de réponse et provisions.
+Il reprend **la méthode et les formats du cours de gestion de projet** (projet PHENIX d'Altermovo) :
+cycle de vie à jalons, planning directeur par domaine, WBS et CBS en heures, risques stratégiques
+en indices de 1 à 4, risques opérationnels en euros, puis budget avec provisions.
 
 Les montants viennent du prévisionnel **v8 du 08/12/2026** (voir [Finance](Finance.md)). Ils sont
 hors taxes et arrondis à la dizaine.
@@ -12,199 +13,309 @@ Retour à l'[accueil du dossier](README.md).
 
 ---
 
-## 1. Le projet et ses acteurs
+## 1. Lettre de mission : le projet, son but et ses acteurs
 
-**Le projet** : lancer AgriTwin, c'est-à-dire créer la société, réunir les moyens de vol et la
-plateforme, les qualifier, puis réussir la **première saison de vols (mars à septembre 2028)**.
-Le projet se termine au bilan de cette saison. Ensuite, la société passe en exploitation
-courante.
+Le cours distingue l'**objectif opérationnel** du projet et le **but** de l'entreprise (objectif
+stratégique). Le projet peut réussir sans que l'entreprise atteigne son but : c'est pour cela qu'il
+y a deux analyses de risques (section 5).
+
+| | AgriTwin |
+|---|---|
+| **Objectif opérationnel** (mission du chef de projet) | Lancer le service : créer la SAS, réunir drones et plateforme, les qualifier, puis réussir la **première saison (mars à décembre 2028)** : 20 fermes et 5 structures suivies, 15 vols par ferme dont 12 garantis (au prorata pour une ferme arrivée en cours de saison), jumeau mis à jour sous 72 h, dans le budget de la section 6 |
+| **But de l'entreprise** (objectif stratégique) | Une société rentable : point mort à 36 fermes, 48 fermes en 2029, 80 en 2030, ouverture de la Vienne en 2031 |
+| **Fin du projet** | Revue de clôture de décembre 2028, avec le retour d'expérience. Ensuite, la société passe en exploitation courante |
 
 | Rôle | Qui | Ce qu'il fait |
 |---|---|---|
-| Maîtrise d'ouvrage (MOA) | Les 6 associés de la SAS AgriTwin, réunis en comité de pilotage | Fixe les objectifs, le budget et les jalons ; décide du GO ou du NO GO |
-| Chef de projet | Matthéo | Planning, coordination des lots, suivi des risques et du budget ; responsable du SAV |
+| Maîtrise d'ouvrage (MOA) | Les 6 associés de la SAS, réunis en comité de pilotage (Copil) | Fixe les objectifs, le budget et les jalons ; décide à chaque revue de passer ou non à la phase suivante |
+| Chef de projet | Matthéo | Planning, coordination des lots, suivi des risques et des coûts ; responsable du SAV |
 | Maîtrise d'œuvre (MOE) interne | Les 6 associés, tous télépilotes | Font les vols, développent la plateforme, vendent |
-| MOE externe (fournisseurs) | Organisme de formation de télépilotes, revendeur DJI, OVHcloud (hébergement), Weenat (sondes), expert-comptable, assureurs | Livrent une partie du travail ou du matériel |
-| Clients | Coopératives et CUMA de Haute-Vienne et de Creuse | Paient le service à 60 €/ha/an |
+| MOE externe (fournisseurs) | Organisme de formation de télépilotes, revendeur DJI, OVHcloud, Weenat (sondes), expert-comptable, assureurs | Livrent une partie du travail ou du matériel |
+| Clients | Coopératives et CUMA de Haute-Vienne et de Creuse | Paient le service à 60 €/ha/an |
 | Bénéficiaires | Les agriculteurs adhérents | Utilisent le jumeau numérique, ne paient rien |
 | Prescripteurs | Chambres d'agriculture 87 et 23, syndicats | Recommandent le service |
 | Financeurs | Banque, Bpifrance, investisseurs | Apportent l'argent du démarrage |
 
-Le contenu du projet suit les cinq étapes du cours. Les **exigences** sont fixées par le contrat
-et la politique SAV : 15 vols, au moins 12 garantis, mise à jour sous 72 h. Les **études** portent
-sur le marché, les payeurs et le droit. La **réalisation** comprend la société, les moyens de vol
-et la plateforme. La **qualification** passe par des vols d'essai et une vérification sur le
-terrain. La **mise en marché** couvre les contrats et la première saison.
+**Règle du périmètre.** Toute demande hors périmètre (une culture de plus, une fonction de plus
+dans l'application) est refusée pendant le projet, sauf si le Copil vote le budget en plus. C'est
+ce qui protège le triangle coût, délai et résultat.
 
-## 2. La roadmap (planning directeur)
+## 2. Cycle de vie et planning directeur
 
-| Phase | Période | Contenu | Jalon de fin |
+Le projet suit les **4 phases du cours**, séparées par **5 jalons de décision** tenus en comité de
+pilotage :
+
+| Jalon | Revue | Date | Condition pour passer |
 |---|---|---|---|
-| 1. Études et plan d'affaires | sept. 2026 → janv. 2027 | Marché, payeurs, prévisionnel, contrat, SAV, charte | **J1** rapport rendu le 18/12/2026 ; **J2** soutenance les 6-7/01/2027 |
-| 2. Validation sur le terrain | janv. → juin 2027 | Enquête auprès de 10 à 15 agriculteurs, rencontre de 5 structures, dossiers de financement | **J3 GO / NO GO (juin 2027)** : au moins 3 lettres d'intention de structures |
-| 3. Création et préparation | juil. 2027 → févr. 2028 | SAS, financements, formation des 6 télépilotes, drones, plateforme v1, vols d'essai | **J4** SAS immatriculée (juil. 2027) ; **J5** financement bouclé (oct. 2027) ; **J6** prêts à voler (févr. 2028) |
-| 4. Première saison | mars → sept. 2028 | Vols toutes les deux semaines, une structure de 4 fermes en plus tous les deux mois | **J7** premier vol facturé (mars 2028) |
-| 5. Bilan et deuxième campagne | oct. 2028 → févr. 2029 | Bilans de campagne, Sommet de l'élevage, signature des structures de 2029 | **J8** 20 fermes et 5 structures (déc. 2028) : **fin du projet** |
-| Ensuite : développement | 2029 → 2031 | 48 fermes en 2029 (point mort à 36), 80 en 2030, ouverture de la Vienne en 2031 | Exploitation courante |
+| **J0** | Revue de cadrage | sept. 2026 | Le sujet mérite d'être étudié (lancement du module PA) |
+| **J1** | Revue d'opportunité | 6-7/01/2027 (soutenance) | Marché, payeurs et modèle économique crédibles ; risques stratégiques analysés |
+| **J2** | Revue de faisabilité (**GO / NO GO**) | juin 2027 | Au moins 3 lettres d'intention de structures ; **accords de financement obtenus, dont le remplacement des 48 000 € de prêts d'honneur** (sinon NO GO ou décision reportée) ; budget et risques opérationnels validés |
+| **J3** | Lancement commercial | mars 2028 | Premier vol facturé |
+| **J4** | Revue de clôture | déc. 2028 | 20 fermes et 5 structures, bilans de campagne, retour d'expérience (REX) |
 
-**Diagramme de Gantt par lot** (■ = lot actif dans le trimestre) :
+**Planning directeur** (phases en colonnes, domaines en lignes, comme le planning PHENIX) :
 
-| Lot | T4 2026 | T1 2027 | T2 2027 | T3 2027 | T4 2027 | T1 2028 | T2 2028 | T3 2028 | T4 2028 |
-|---|---|---|---|---|---|---|---|---|---|
-| 1. Pilotage | ■ | ■ | ■ | ■ | ■ | ■ | ■ | ■ | ■ |
-| 2. Études et validation | ■ | ■ | ■ | | | | | | |
-| 3. Création et cadre juridique | | | | ■ | ■ | | | | |
-| 4. Moyens de vol | | | | ■ | ■ | ■ | | | |
-| 5. Plateforme et capteurs | ■ | | | ■ | ■ | ■ | ■ | ■ | |
-| 6. Qualification | | | | | | ■ | ■ | | |
-| 7. Mise en marché | | ■ | ■ | ■ | ■ | ■ | ■ | ■ | ■ |
-| 8. Première saison | | | | | | ■ | ■ | ■ | ■ |
+| | **Exploration** (sept. 2026 → janv. 2027) | **Préparation** (janv. → juin 2027) | **Mise en œuvre** (juil. 2027 → févr. 2028) | **Finalisation** (mars → déc. 2028) |
+|---|---|---|---|---|
+| **Marketing et commercial** | Étude de marché et de la concurrence ; étude des payeurs ; positionnement à 60 €/ha | Enquête auprès de 10 à 15 agriculteurs ; rencontre de 5 structures ; lettres d'intention | Grille de prix ; démarchage ; analyses d'essai offertes ; premiers contrats | Signature d'une structure tous les deux mois ; Sommet de l'élevage (oct.) ; contrats 2029 |
+| **Technique** | Choix du drone (Mavic 3M) et des logiciels ; maquette du jumeau | Cahier des charges de la plateforme ; plan des tournées | Formation des 6 télépilotes ; achat des drones ; plateforme v1 ; sondes ; vols d'essai et calibrage | Vols toutes les deux semaines ; mise à jour sous 72 h ; vérification terrain des alertes |
+| **Juridique et financier** | Prévisionnel ; statut juridique ; analyse réglementaire (drones, conseil phytosanitaire) | Plan de financement ; dossiers Bourse French Tech et Bpifrance | SAS, pacte d'associés ; assurances ; AlphaTango et MANEX ; contrat, SAV, charte, RGPD | Comptes mensuels ; suivi des réclamations ; bilan financier de la saison |
+| **Pilotage** | Lettre de mission ; risques stratégiques | WBS, CBS, risques opérationnels, budget | Planning, coûts et risques suivis en continu, Copil mensuel | Copil mensuel ; **bilan et REX** (déc. 2028) |
 
-Chemin critique : **J3 → J4 → J5 → formation des télépilotes → J6 → J7.** Un retard de la
-formation ou des drones repousse le premier vol, et la saison ne se rattrape pas. Les vols ne
-rapportent rien d'octobre à février.
+**Enchaînement déterminant pour le lancement** : accords de financement → J2 → immatriculation de la
+SAS → déblocage des fonds → formation des télépilotes et achat des drones → vols d'essai et
+qualification de la plateforme → J3. C'est le chemin critique probable ; il sera confirmé par le
+planning détaillé (durées, antériorités, marges). Un retard de la formation ou des drones repousse le
+premier vol, et la saison ne se rattrape pas : les vols ne rapportent rien d'octobre à février.
+
+**Roadmap** (vue longue, après le projet) : 48 fermes en 2029, 80 en 2030, ouverture de la Vienne
+en 2031 à condition de suivre 80 fermes, offre capteurs et coaching agronomique en option.
 
 ## 3. Le WBS (lots de travaux et tâches)
 
-Les responsables viennent de la répartition du 18/11/2026. **Proposition, à valider par
-l'équipe.**
+Deux niveaux, comme dans le cours : **8 lots** de travaux, décomposés en **31 tâches**. Les
+responsables viennent de la répartition du 18/11/2026. **Proposition, à valider par l'équipe.**
 
 | N° | Lot et tâches | Responsable | Livrable |
 |---|---|---|---|
 | **1** | **Pilotage du projet** | Matthéo | |
-| 1.1 | Planning, jalons et comités de pilotage mensuels | Matthéo | Roadmap à jour |
-| 1.2 | Suivi des risques et du budget | Matthéo | Registre des risques, tableau du budget |
-| 1.3 | Comptabilité, banque, relation avec l'expert-comptable | Aziz | Comptes mensuels |
+| 1.1 | Planning, jalons, comités de pilotage | Matthéo | Planning directeur à jour, comptes rendus |
+| 1.2 | Suivi des risques et du budget | Matthéo | Cartographies des risques, tableau des dépenses |
+| 1.3 | Comptabilité, banque, expert-comptable | Aziz | Comptes mensuels |
+| 1.4 | Gestion du personnel associé (mutuelle, médecine du travail) | Aziz | Affiliations |
 | **2** | **Études et validation** | Yasser et Souhaib | |
 | 2.1 | Étude de marché et de la concurrence | Yasser | [Marketing](Marketing.md) |
-| 2.2 | Étude des payeurs : budget, décideur et mode d'achat des structures | Yasser et Souhaib | Fiche par structure |
-| 2.3 | Enquête auprès de 10 à 15 agriculteurs et de 2 ou 3 structures | Souhaib | Synthèse de l'enquête |
+| 2.2 | Étude des payeurs (budget, décideur, mode d'achat) | Yasser et Souhaib | Fiche par structure |
+| 2.3 | Enquête auprès de 10 à 15 agriculteurs | Souhaib | Synthèse de l'enquête |
 | 2.4 | Prévisionnel et plan de financement | Aziz et Matthéo | [Finance](Finance.md), Excel v8 |
-| 2.5 | Lettres d'intention des structures (jalon J3) | Yasser | Au moins 3 lettres |
+| 2.5 | Lettres d'intention des structures (jalon J2) | Yasser | Au moins 3 lettres |
 | **3** | **Création et cadre juridique** | Noua | |
-| 3.1 | Statuts, pacte d'associés, immatriculation de la SAS | Noua | Kbis |
-| 3.2 | Dossiers de financement (banque, Bpifrance, investisseurs) | Aziz | Accords de financement |
+| 3.1 | Statuts, pacte d'associés, immatriculation | Noua | Kbis |
+| 3.2 | Dossiers de financement | Aziz | Accords de financement |
 | 3.3 | Assurances (RC drone, RC pro, casse) | Noua | Attestations |
-| 3.4 | Contrat de prestation, politique SAV, charte éthique, RGPD | Noua et Matthéo | [Contrat](Contrat%20de%20prestation.md), [SAV](Politique%20SAV.md), [Charte](Charte%20ethique.md) |
+| 3.4 | Contrat, politique SAV, charte éthique, RGPD | Noua et Matthéo | [Contrat](Contrat%20de%20prestation.md), [SAV](Politique%20SAV.md), [Charte](Charte%20ethique.md) |
 | **4** | **Moyens de vol** | Yasser | |
 | 4.1 | Formation et certificats des 6 télépilotes | Yasser | 6 certificats |
-| 4.2 | Enregistrement AlphaTango, manuel d'exploitation (MANEX) | Yasser | Exploitant déclaré |
+| 4.2 | AlphaTango, manuel d'exploitation (MANEX) | Yasser | Exploitant déclaré |
 | 4.3 | Achat de 3 drones Mavic 3M et des batteries | Yasser | Drones reçus |
-| 4.4 | Location des 2 utilitaires, plan des tournées | Matthéo | Tournées 87 et 23 |
+| 4.4 | Location des utilitaires, plan des tournées | Matthéo | Tournées 87 et 23 |
 | **5** | **Plateforme et capteurs** | Aziz | |
-| 5.1 | Chaîne de traitement des images (PIX4Dfields ou DJI Terra) | Aziz | Cartes NDVI et NDRE |
-| 5.2 | Jumeau numérique et application v1, hébergement dans l'UE | Aziz | Application en ligne |
-| 5.3 | Sécurité et sauvegardes (chiffrement, sauvegarde quotidienne) | Aziz | Plan de sauvegarde |
-| 5.4 | Pose des sondes de sol (option capteurs) | Chaima | Sondes en service |
+| 5.1 | Chaîne de traitement des images | Aziz | Cartes NDVI et NDRE |
+| 5.2 | Jumeau numérique et application v1 | Aziz | Application en ligne |
+| 5.3 | Sécurité et sauvegardes, hébergement dans l'UE | Aziz | Plan de sauvegarde |
+| 5.4 | Pose des sondes de sol | Chaima | Sondes en service |
 | **6** | **Qualification** | Aziz et Yasser | |
-| 6.1 | Vols d'essai et calibrage (capteur d'ensoleillement, RTK) | Yasser | Procédure de vol |
-| 6.2 | Vérification sur le terrain des anomalies détectées | Souhaib | Taux d'alertes confirmées |
+| 6.1 | Vols d'essai et calibrage | Yasser | Procédure de vol |
+| 6.2 | Vérification sur le terrain des premières alertes | Souhaib | Taux d'alertes confirmées |
 | 6.3 | Test de l'application avec 2 agriculteurs pilotes | Chaima | Liste des corrections |
 | **7** | **Mise en marché** | Chaima et Souhaib | |
-| 7.1 | Grille tarifaire et offre (abonnement, capteurs, coaching) | Chaima | Grille de prix |
-| 7.2 | Démarchage, analyse d'essai offerte, signature des contrats | Chaima | Contrats signés |
-| 7.3 | Communication (plaquette, Sommet de l'élevage) | Souhaib | Supports, stand |
-| **8** | **Première saison** | Matthéo | |
-| 8.1 | Tournées de vol toutes les deux semaines, de mars à septembre | Les 6 associés | 15 vols par ferme |
-| 8.2 | Mise à jour du jumeau sous 72 h et envoi des alertes | Aziz | Rapports de vol |
+| 7.1 | Offre et grille de prix | Chaima | Grille de prix |
+| 7.2 | Démarchage, analyses d'essai, signature des contrats | Chaima | Contrats signés |
+| 7.3 | Communication, Sommet de l'élevage | Souhaib | Plaquette, stand |
+| **8** | **Première saison (mars à décembre 2028)** | Matthéo | |
+| 8.1 | Tournées de vol toutes les deux semaines | Les 6 associés | 15 vols par ferme |
+| 8.2 | Mise à jour du jumeau sous 72 h, alertes | Aziz | Rapports de vol |
 | 8.3 | SAV et réclamations | Matthéo | Tableur du SAV |
-| 8.4 | Bilan de campagne par structure | Souhaib | Bilans (oct. 2028) |
+| 8.4 | Bilans de campagne et retour d'expérience | Souhaib | Bilans, REX |
 
-## 4. Le CBS (coûts par lot)
+## 4. Le CBS (coût sec du projet)
 
-Coût du projet de **juillet 2027 à décembre 2028**, soit les besoins de démarrage et l'année 1 de
-la v8. Les investissements sont comptés en entier, sans amortissement. Le travail des lots 2, 5 et
-6 ne coûte que le temps des associés, déjà compté dans la ligne « Main-d'œuvre ».
+Construit comme la CBS PHENIX : pour chaque tâche, **travail (heures) × taux horaire = coût de
+ressource**, plus les **coûts fixes** (achats, prestations externes) ; les coûts des tâches
+remontent aux lots, puis au projet (ligne 0). C'est un **coût sec** : il suppose que tout se passe
+comme prévu. Les risques et les imprévus sont ajoutés au budget (section 6).
 
-| Lot | Postes (source : v8) | Coût |
-|---|---|---|
-| 1. Pilotage | Expert-comptable 1 700 ; téléphone et internet 1 500 ; frais bancaires 110 ; intérêts du prêt 480 | 3 790 € |
-| 2. Études et validation | Fait par l'équipe | 0 € |
-| 3. Création et cadre juridique | Formalités 250 ; statuts et avocat 800 ; assurances 2 310 | 3 360 € |
-| 4. Moyens de vol | 6 formations de télépilote 8 880 ; 3 drones 11 400 ; batteries 410 | 20 690 € |
-| 5. Plateforme et capteurs | Ordinateur 1 500 ; logiciels et serveur 2 290 ; sondes 5 250 | 9 040 € |
-| 6. Qualification | Comprise dans les lots 4 et 8 | 0 € |
-| 7. Mise en marché | Communication, salon et analyses d'essai | 1 650 € |
-| 8. Première saison | Utilitaires 7 700 ; carburant 1 000 ; déplacements 1 460 ; entretien 300 | 10 460 € |
-| Main-d'œuvre (tous les lots) | 6 associés à 1 000 € net de mars à déc. 2028 : 60 000 ; charges sociales avec l'ACRE 19 800 ; mutuelle 1 620 ; médecine du travail 660 | 82 080 € |
-| **Coût du projet** | | **131 070 €** |
+**Le travail des associés n'est pas gratuit**, même quand il n'est pas payé. Taux retenu :
+**10 €/h**, le coût réel d'un associé dans la v8 (1 000 € net par mois, charges avec l'ACRE :
+79 800 € pour 7 980 heures payées de mars à décembre 2028, soit 1 330 heures par associé). Les
+heures faites avant mars 2028 (études, création, formation, plateforme) ne sont pas payées, mais
+elles sont **valorisées au même taux**.
 
-Contrôle : 131 070 € = besoins de démarrage de la v8 (28 490 €) + charges fixes de l'année 1
-(22 300 €) + personnel (79 800 €) + intérêts (480 €).
+| WBS | Tâche | Heures avant mars 2028 | Heures mars à déc. 2028 | Travail (h) | Taux (€/h) | Coût ressource | Coûts fixes | Coût complet |
+|---|---|---|---|---|---|---|---|---|
+| **0** | **Projet AgriTwin** | **4 130** | **7 980** | **12 110** | | **121 100** | **51 270** | **172 370** |
+| **1** | **Pilotage du projet** | **280** | **490** | **770** | | **7 700** | **6 070** | **13 770** |
+| 1.1 | Planning, jalons, comités de pilotage | 140 | 210 | 350 | 10 | 3 500 | 0 | 3 500 |
+| 1.2 | Suivi des risques et du budget | 70 | 140 | 210 | 10 | 2 100 | 0 | 2 100 |
+| 1.3 | Comptabilité, banque, expert-comptable | 70 | 140 | 210 | 10 | 2 100 | 3 790 | 5 890 |
+| 1.4 | Gestion du personnel associé | 0 | 0 | 0 | 10 | 0 | 2 280 | 2 280 |
+| **2** | **Études et validation** | **910** | **0** | **910** | | **9 100** | **0** | **9 100** |
+| 2.1 | Étude de marché et de la concurrence | 210 | 0 | 210 | 10 | 2 100 | 0 | 2 100 |
+| 2.2 | Étude des payeurs (budget, décideur, mode d'achat) | 140 | 0 | 140 | 10 | 1 400 | 0 | 1 400 |
+| 2.3 | Enquête auprès de 10 à 15 agriculteurs | 210 | 0 | 210 | 10 | 2 100 | 0 | 2 100 |
+| 2.4 | Prévisionnel et plan de financement | 210 | 0 | 210 | 10 | 2 100 | 0 | 2 100 |
+| 2.5 | Lettres d'intention des structures | 140 | 0 | 140 | 10 | 1 400 | 0 | 1 400 |
+| **3** | **Création et cadre juridique** | **420** | **0** | **420** | | **4 200** | **3 360** | **7 560** |
+| 3.1 | Statuts, pacte d'associés, immatriculation | 105 | 0 | 105 | 10 | 1 050 | 1 050 | 2 100 |
+| 3.2 | Dossiers de financement | 140 | 0 | 140 | 10 | 1 400 | 0 | 1 400 |
+| 3.3 | Assurances (RC drone, RC pro, casse) | 35 | 0 | 35 | 10 | 350 | 2 310 | 2 660 |
+| 3.4 | Contrat, politique SAV, charte éthique, RGPD | 140 | 0 | 140 | 10 | 1 400 | 0 | 1 400 |
+| **4** | **Moyens de vol** | **595** | **0** | **595** | | **5 950** | **20 690** | **26 640** |
+| 4.1 | Formation et certificats des 6 télépilotes | 420 | 0 | 420 | 10 | 4 200 | 8 880 | 13 080 |
+| 4.2 | AlphaTango, manuel d'exploitation (MANEX) | 70 | 0 | 70 | 10 | 700 | 0 | 700 |
+| 4.3 | Achat de 3 drones Mavic 3M et des batteries | 35 | 0 | 35 | 10 | 350 | 11 810 | 12 160 |
+| 4.4 | Location des utilitaires, plan des tournées | 70 | 0 | 70 | 10 | 700 | 0 | 700 |
+| **5** | **Plateforme et capteurs** | **1 330** | **630** | **1 960** | | **19 600** | **9 040** | **28 640** |
+| 5.1 | Chaîne de traitement des images | 280 | 0 | 280 | 10 | 2 800 | 2 290 | 5 090 |
+| 5.2 | Jumeau numérique et application v1 | 840 | 560 | 1 400 | 10 | 14 000 | 1 500 | 15 500 |
+| 5.3 | Sécurité et sauvegardes, hébergement dans l'UE | 105 | 70 | 175 | 10 | 1 750 | 0 | 1 750 |
+| 5.4 | Pose des sondes de sol | 105 | 0 | 105 | 10 | 1 050 | 5 250 | 6 300 |
+| **6** | **Qualification** | **175** | **280** | **455** | | **4 550** | **0** | **4 550** |
+| 6.1 | Vols d'essai et calibrage | 175 | 0 | 175 | 10 | 1 750 | 0 | 1 750 |
+| 6.2 | Vérification sur le terrain des premières alertes | 0 | 210 | 210 | 10 | 2 100 | 0 | 2 100 |
+| 6.3 | Test de l'application avec 2 agriculteurs pilotes | 0 | 70 | 70 | 10 | 700 | 0 | 700 |
+| **7** | **Mise en marché** | **420** | **1 330** | **1 750** | | **17 500** | **1 650** | **19 150** |
+| 7.1 | Offre et grille de prix | 70 | 0 | 70 | 10 | 700 | 0 | 700 |
+| 7.2 | Démarchage, analyses d'essai, signature des contrats | 280 | 1 050 | 1 330 | 10 | 13 300 | 150 | 13 450 |
+| 7.3 | Communication, Sommet de l'élevage | 70 | 280 | 350 | 10 | 3 500 | 1 500 | 5 000 |
+| **8** | **Première saison (mars à décembre 2028)** | **0** | **5 250** | **5 250** | | **52 500** | **10 460** | **62 960** |
+| 8.1 | Tournées de vol toutes les deux semaines | 0 | 3 220 | 3 220 | 10 | 32 200 | 10 460 | 42 660 |
+| 8.2 | Mise à jour du jumeau sous 72 h, alertes | 0 | 1 260 | 1 260 | 10 | 12 600 | 0 | 12 600 |
+| 8.3 | SAV et réclamations | 0 | 560 | 560 | 10 | 5 600 | 0 | 5 600 |
+| 8.4 | Bilans de campagne et retour d'expérience | 0 | 210 | 210 | 10 | 2 100 | 0 | 2 100 |
 
-## 5. L'analyse des risques
-
-**Méthode.** Chaque risque est décrit par sa **chaîne causale** : un facteur de risque mène à un
-événement, qui a une conséquence. On l'évalue ensuite par sa probabilité P sur la durée du projet
-et par son impact I, en euros. L'exposition vaut **P × I**. Après la réponse (éviter, réduire,
-transférer ou accepter), on recalcule l'**exposition résiduelle**. Les provisions sont calculées à
-partir de cette exposition résiduelle.
-
-Deux tableaux, comme demandé :
-- les **risques opérationnels** viennent de l'exécution : vols, matériel, plateforme, équipe ;
-- les **risques stratégiques** touchent le modèle : clients, prix, concurrence, financement,
-  réglementation.
-
-### Tableau 1 : risques opérationnels
-
-| N° | Chaîne causale (facteur → événement → conséquence) | P | I | P × I | Réponse | Résiduel |
-|---|---|---|---|---|---|---|
-| O1 | Pluie ou vent au-dessus de 12 m/s en avril → vols manqués → avoir de 1/15 par vol en dessous de 12 | 40 % | 3 320 € | 1 330 € | **Réduire** : rattrapage sous 7 jours, samedis en pointe, 12 vols sur 15 garantis | 20 % → 660 € |
-| O2 | Chute ou panne du drone en saison → 2 à 3 semaines sans vol → rachat du drone et avoirs | 30 % | 7 120 € | 2 140 € | **Réduire** : drone de secours dès l'année 1 ; **transférer** : DJI Care | 30 % × 500 € de franchise → 150 € |
-| O3 | Maladie ou blessure d'un télépilote en pointe → vols reportés | 30 % | 1 660 € | 500 € | **Réduire** : les 6 associés sont tous télépilotes | 10 % → 170 € |
-| O4 | Les indices repèrent une anomalie sans nommer la maladie → fausse alerte ou alerte manquée → réclamation, une structure perdue | 30 % | 19 920 € | 5 980 € | **Réduire** : vérification sur le terrain, « aide à la décision » écrite au contrat ; **transférer** : RC pro, plafond contractuel | 10 % → 1 990 € |
-| O5 | Panne ou piratage de la plateforme → données indisponibles ou fuite → avoirs, notification à la CNIL | 10 % | 10 000 € | 1 000 € | **Réduire** : chiffrement, sauvegarde quotidienne, hébergement dans l'UE | 5 % → 500 € |
-| O6 | Formation ou livraison des drones en retard → premier vol après mars 2028 → 2 mois de chiffre d'affaires perdus | 20 % | 3 320 € | 660 € | **Réduire** : formation dès septembre 2027, drones commandés en décembre | 5 % → 170 € |
-| O7 | Parcelle en zone interdite (ZICAD, zone militaire) → vol impossible → ferme perdue | 20 % | 4 980 € | 1 000 € | **Éviter** : vérifier la carte des zones (Géoportail) avant de signer | 5 % → 250 € |
-| O8 | Chute du drone sur une personne ou un véhicule → dommages → responsabilité civile et pénale | 5 % | 50 000 € | 2 500 € | **Transférer** : RC drone ; **réduire** : MANEX, pas de survol de personnes | 5 % × 1 000 € de franchise → 50 € |
-| | **Total** | | | **15 110 €** | | **3 940 €** |
-
-### Tableau 2 : risques stratégiques
-
-| N° | Chaîne causale (facteur → événement → conséquence) | P | I | P × I | Réponse | Résiduel |
-|---|---|---|---|---|---|---|
-| S1 | Budget serré ou décision lente des structures → 40 % de fermes en moins (scénario prudent de la v8) → perte plus forte en année 1 | 40 % | 18 880 € | 7 550 € | **Réduire** : lettres d'intention avant de créer la société (J3), analyse d'essai offerte | 20 % → 3 780 € |
-| S2 | Prix de 60 €/ha jugé cher face au satellite (8 à 16 €/ha) → remise de 10 % | 30 % | 4 980 € | 1 490 € | **Réduire** : argument de 4 €/ha par vol et d'un gain de 28 à 60 €/ha | 15 % → 750 € |
-| S3 | Chambre d'agriculture équipée de drones, Chouette ou satellite gratuit → une structure part chez un concurrent | 20 % | 19 920 € | 3 980 € | **Réduire** : jumeau numérique et suivi régulier, chambres traitées en prescripteurs | 10 % → 1 990 € |
-| S4 | Prêts d'honneur personnels écartés (48 000 €) et pas encore remplacés → financement incomplet → démarrage retardé | 50 % | 48 000 € | 24 000 € | **Réduire** : Bourse French Tech, prêt d'amorçage Bpifrance, Pass Start-Up de la Région, prêt bancaire plus élevé | 20 % → 9 600 €, **traité dans le plan de financement, pas en provision** |
-| S5 | Fin de l'ACRE et 3e utilitaire début 2029 → trésorerie à 22 510 € fin mars 2029, sous la réserve de 33 760 € | 60 % | 11 250 € | 6 750 € | **Réduire** : signer 5 fermes de plus avant mars 2029, louer le 3e utilitaire en mai | 20 % → 2 250 € |
-| S6 | Recommandation prise pour du conseil phytosanitaire → activité sans agrément → amende (L254-12) | 10 % | 15 000 € | 1 500 € | **Éviter** : aucune recommandation de produit, l'agriculteur décide | 2 % → 300 € |
-| S7 | Un seul fournisseur (DJI) → hausse des prix ou restriction d'import → drones plus chers ou en retard | 15 % | 4 000 € | 600 € | **Accepter** et surveiller, chercher une solution de remplacement en année 2 | 15 % → 600 € |
-| S8 | Départ d'un associé → compétence perdue, parts à racheter | 30 % | 5 000 € | 1 500 € | **Réduire** : pacte d'associés avec clause de sortie, deux personnes formées par tâche | 15 % → 750 € |
-| | **Total** | | | **47 370 €** | | **10 420 € (sans S4)** |
-
-**Les risques prioritaires** sont ceux qui ont la plus forte exposition avant réponse :
-
-| | Impact faible (< 5 000 €) | Impact moyen (5 000 à 20 000 €) | Impact fort (> 20 000 €) |
-|---|---|---|---|
-| **P ≥ 30 %** | O1, O3, S2 | O2, O4, S1, S5, S8 | S4 |
-| **10 à 29 %** | O6, O7, S7 | O5, S3, S6 | |
-| **< 10 %** | | | O8 |
-
-S4 (financement) et S1 (clients) sont les deux risques à suivre en priorité au comité de
-pilotage. Ce sont aussi les deux conditions du jalon GO / NO GO de juin 2027.
-
-## 6. Provisions pour risques et budget du projet
-
-| | Montant |
+| Lecture du CBS | Montant |
 |---|---|
-| Coût du projet (CBS) | 131 070 € |
-| Provision pour risques opérationnels (exposition résiduelle) | 3 940 € |
-| Provision pour risques stratégiques (exposition résiduelle, sans S4) | 10 420 € |
-| **Budget du projet** | **145 430 €** |
+| Travail valorisé : 12 110 heures × 10 €/h | 121 100 € |
+| dont travail payé (mars à déc. 2028, 7 980 h) | 79 800 € |
+| dont travail non payé, valorisé (4 130 h avant mars 2028) | 41 300 € |
+| Coûts fixes (achats et prestations, v8) | 51 270 € |
+| **Coût sec du projet** | **172 370 €** |
+| dont **décaissé** (travail payé et coûts fixes) | **131 070 €** |
 
-- La provision de **14 360 €** ne demande pas d'argent en plus. Dans la v8, le point bas de
-  trésorerie de l'année 1 (48 750 €) dépasse de **14 990 €** la réserve de 3 mois (33 760 €).
-  La marge couvre donc la provision.
-- Le risque de financement (S4) ne se couvre pas par une provision. Il faut **remplacer les
-  48 000 €** de prêts d'honneur personnels par un financement versé à la société. Tant que ce
-  n'est pas fait, le budget n'est pas financé en entier.
-- Règle de suivi : un risque qui se réalise est payé sur la provision. Celle qui n'a pas servi à
-  la fin du projet (décembre 2028) revient en trésorerie, ce qui aide à passer le creux de mars 2029.
+- Contrôle : la partie décaissée (131 070 €) est égale aux besoins de démarrage de la v8 (28 490 €),
+  aux charges fixes de l'année 1 (22 300 €), au personnel (79 800 €) et aux intérêts (480 €).
+- Le **pilotage** (lot 1) vaut 13 770 €, soit **6,5 % du budget** (section 6), dans la fourchette de 5
+  à 10 % donnée en cours. La tâche 1.4 n'a pas d'heures : ce sont des cotisations payées à des tiers.
+- Les 7 980 heures payées se répartissent entre la première saison (lot 8, 5 250 h) et les autres
+  lots (2 730 h : démarchage, plateforme, vérification terrain, pilotage).
+- Au taux d'un ingénieur salarié (60 €/h dans l'exemple du cours), les 12 110 heures vaudraient
+  726 600 €. La différence est l'effort des fondateurs, payés 1 000 € net par mois.
+
+## 5. L'analyse des risques : deux tableaux, deux méthodes
+
+Comme dans le cours, **deux analyses** qui ne portent ni sur la même période ni sur le même
+objectif :
+
+| | Risques stratégiques | Risques opérationnels |
+|---|---|---|
+| Période | **Exploitation**, après la clôture (à partir de janvier 2029) | **Projet**, de J0 à J4 (sept. 2026 à déc. 2028) ; chiffrés à J2 pour la mise en œuvre et la finalisation |
+| Ce qu'ils menacent | Le but de l'entreprise (rentabilité) | L'objectif opérationnel : coût, délai, résultat |
+| Méthode | **Qualitative** : indices P et I de 1 à 4, criticité C = P × I (1 à 16) | **Quantitative** : Pr de 0 à 1, perte potentielle PP en €, exposition Exp = Pr × PP |
+| Quand | Phase d'exploration, avant la revue d'opportunité (J1) | Fin de la préparation, avant la revue de faisabilité (J2) |
+| Ce qu'elle produit | Des réponses, dont certaines deviennent des tâches du WBS | Le budget risque (coût des réponses) et la provision opérationnelle |
+
+Chaque risque est évalué **deux fois** : avant la réponse (ante) et après (post, le risque
+résiduel). Les notes sont des estimations de l'équipe, à revoir en groupe à chaque Copil.
+
+### Tableau 1 : cartographie des risques stratégiques (exploitation)
+
+P : probabilité (1 à 4). I : impact (1 à 4). C : criticité, C = P × I (1 à 16).
+
+| Risques | P ante | I ante | C ante | Réponses | P post | I post | C post |
+|---|---|---|---|---|---|---|---|
+| **Marché** | | | | | | | |
+| Structures lentes à décider ou sans budget | 3 | 4 | 12 | Viser aussi les CUMA, contrats sur 3 ans | 2 | 3 | 6 |
+| Prix de 60 €/ha jugé cher face au satellite | 3 | 3 | 9 | Argument chiffré : 4 €/ha par vol, gain de 28 à 60 €/ha | 2 | 3 | 6 |
+| Les agriculteurs n'ouvrent pas l'application | 2 | 3 | 6 | Prise en main sur place, alertes par SMS | 1 | 3 | 3 |
+| **Concurrence** | | | | | | | |
+| Satellite gratuit de plus en plus précis | 3 | 3 | 9 | Intégrer le satellite au jumeau, vendre le suivi | 2 | 2 | 4 |
+| Chambres d'agriculture équipées de drones | 2 | 3 | 6 | Les associer comme prescripteurs | 1 | 3 | 3 |
+| Arrivée d'un concurrent financé en Limousin | 2 | 3 | 6 | Indépendance vis-à-vis des vendeurs de produits, proximité | 2 | 2 | 4 |
+| **Technologie** | | | | | | | |
+| Fournisseur unique (DJI) : prix, restrictions d'import | 3 | 3 | 9 | Veille sur les capteurs multispectraux hors DJI | 2 | 3 | 6 |
+| Les indices ne nomment pas la maladie : client déçu | 3 | 3 | 9 | Promettre « où aller voir », agronome partenaire | 1 | 3 | 3 |
+| Mavic 3M arrêté ou dépassé | 2 | 2 | 4 | Amortissement sur 3 ans, veille technologique | 1 | 2 | 2 |
+| **Économie et finance** | | | | | | | |
+| Trésorerie sous la réserve en mars 2029 (fin de l'ACRE) | 4 | 3 | 12 | Signer 5 fermes de plus avant mars, 3e utilitaire en mai | 2 | 3 | 6 |
+| Coût du SAV sous-estimé | 2 | 2 | 4 | Tableur du SAV, limites écrites au contrat | 1 | 2 | 2 |
+| **Réglementation et juridique** | | | | | | | |
+| Règles européennes des drones durcies | 2 | 3 | 6 | Veille DGAC, certificats à jour | 1 | 3 | 3 |
+| Litige après une fausse alerte | 2 | 3 | 6 | Obligation de moyens, plafond de responsabilité, RC pro | 1 | 2 | 2 |
+| Évolution du RGPD ou des données agricoles | 1 | 2 | 2 | Données hébergées dans l'UE, charte éthique | 1 | 1 | 1 |
+| **Commerce et réputation** | | | | | | | |
+| Une coopérative mécontente nuit au bouche-à-oreille | 2 | 4 | 8 | Mesurer la satisfaction, réclamation traitée sous 15 jours | 1 | 3 | 3 |
+| Riverains opposés aux survols | 2 | 2 | 4 | Informer les mairies, horaires fixes | 1 | 2 | 2 |
+| **Modèle économique** | | | | | | | |
+| Dépendance à 2 ou 3 structures (plus de la moitié du CA) | 3 | 4 | 12 | Au plus 25 % du CA par client | 2 | 3 | 6 |
+| Activité saisonnière (vols de mars à septembre) | 2 | 3 | 6 | Facturation mensuelle lissée sur l'année | 1 | 2 | 2 |
+| Ouverture de la Vienne trop tôt | 2 | 3 | 6 | Ouverture conditionnée à 80 fermes suivies | 1 | 3 | 3 |
+| **Totaux** | | | **136** | | | | **67** |
+
+Les risques les plus critiques avant réponse (C = 12) sont la **lenteur des structures**, la
+**dépendance à quelques structures** et la **trésorerie de mars 2029**. Les réponses font baisser la
+criticité totale de 136 à 67. Le financement du démarrage (48 000 € de prêts d'honneur à remplacer)
+n'est pas un risque d'exploitation : c'est une condition du GO de juin 2027 (J2).
+
+### Tableau 2 : cartographie des risques opérationnels (projet)
+
+Pr : probabilité (0 à 1). PP : perte potentielle (€). Exp : exposition au risque, Exp = Pr × PP (€).
+Le coût d'une réponse ne compte que la dépense en plus du CBS (par exemple, des journées de
+calibrage en plus sur 2 fermes pilotes). Une ferme perdue en 2028 vaut 2 360 € : c'est l'écart de
+résultat de l'année 1 entre le scénario central et le scénario prudent de la v8 (18 880 € pour
+8 fermes en moins). Les calculs sont faits sur les valeurs exactes et arrondis à l'affichage.
+
+| Risques opérationnels | Pr ante | PP ante | Exp ante | Réponses | Coût | Pr post | PP post | Exp post |
+|---|---|---|---|---|---|---|---|---|
+| **Technique** | | | | | | | | |
+| Plateforme pas prête pour le premier vol (mars 2028) | 0,3 | 8 000 | 2 400 | Version minimale (cartes et tableau de bord) prête en décembre 2027, testée en janvier | 0 | 0,1 | 8 000 | 800 |
+| Casse ou perte d'un drone en pleine saison | 0,3 | 7 120 | 2 140 | Troisième drone gardé en secours ; assurance casse (au CBS) | 0 | 0,3 | 500 | 150 |
+| Indices mal calibrés : fausses alertes, structure perdue | 0,3 | 9 440 | 2 830 | Calibrage sur 2 fermes pilotes avant la saison, vérification terrain des premières alertes | 400 | 0,1 | 9 440 | 940 |
+| Panne ou piratage de la plateforme | 0,1 | 10 000 | 1 000 | Chiffrement, sauvegarde quotidienne hors site, hébergement dans l'UE | 60 | 0,05 | 10 000 | 500 |
+| **Planning** | | | | | | | | |
+| Formation ou drones en retard : premier vol après mars | 0,2 | 3 320 | 660 | Formation dès septembre 2027, drones commandés en décembre | 0 | 0,05 | 3 320 | 170 |
+| Météo d'avril : vols reportés au-delà du délai garanti | 0,4 | 3 320 | 1 330 | Rattrapage sous 7 jours, samedis en pointe | 0 | 0,2 | 3 320 | 660 |
+| Glissement des tâches normales, qui deviennent critiques | 0,5 | 5 000 | 2 500 | Point planning chaque semaine, comité de pilotage mensuel | 0 | 0,1 | 5 000 | 500 |
+| **Économie** | | | | | | | | |
+| Dépassement du budget (devis, prix, carburant) | 0,5 | 13 110 | 6 560 | Devis avant chaque achat, tableau de bord mensuel des dépenses | 0 | 0,2 | 13 110 | 2 620 |
+| 12 fermes signées en 2028 au lieu de 20 | 0,4 | 18 880 | 7 550 | Lettres d'intention avant le GO, analyses d'essai offertes | 300 | 0,2 | 18 880 | 3 780 |
+| **Ressources humaines** | | | | | | | | |
+| Absence ou départ d'un associé en pleine saison | 0,3 | 5 000 | 1 500 | Binômes sur les tâches clés, 6 télépilotes, pacte d'associés avec clause de sortie | 400 | 0,15 | 5 000 | 750 |
+| **Fournisseurs et partenaires** | | | | | | | | |
+| Défaillance de l'organisme de formation ou du fournisseur de sondes | 0,1 | 5 250 | 520 | Deux organismes consultés, paiement à la livraison | 0 | 0,05 | 5 250 | 260 |
+| **Conformité et sécurité** | | | | | | | | |
+| Parcelle en zone interdite de vol : ferme perdue | 0,2 | 2 360 | 470 | Vérifier la carte des zones (Géoportail) avant de signer | 0 | 0,05 | 2 360 | 120 |
+| Chute du drone sur une personne ou un véhicule | 0,05 | 50 000 | 2 500 | RC drone (au CBS), MANEX, aucun survol de personnes | 0 | 0,05 | 1 000 | 50 |
+| Recommandation prise pour du conseil phytosanitaire | 0,1 | 15 000 | 1 500 | Aucun produit ni dose conseillé, l'agriculteur décide | 0 | 0,02 | 15 000 | 300 |
+| **Totaux (€)** | | | **33 460** | | **1 160** | | | **11 600** |
+
+Les réponses coûtent **1 160 €** et font baisser l'exposition de **33 460 €** à **11 600 €**. Les
+plus fortes expositions avant réponse sont les fermes non signées en 2028 (7 550 €), le
+dépassement du budget (6 560 €) et les fausses alertes (2 830 €). Chaque risque a un **pilote**,
+le responsable du lot concerné, qui suit la réponse et alerte le chef de projet.
+
+## 6. Le budget du projet
+
+Le budget suit la règle du cours : **CBS + budget risque + provision opérationnelle + provision
+générale**.
+
+| Composante | Comment on la calcule | Montant |
+|---|---|---|
+| CBS (coût sec) | Section 4 | 172 370 € |
+| Budget risque | Coût des réponses aux risques opérationnels | 1 160 € |
+| Provision opérationnelle | Exposition résiduelle des risques opérationnels | 11 600 € |
+| Provision générale | **15 % du CBS** pour les aléas et imprévus : entreprise nouvelle, sans retour d'expérience | 25 860 € |
+| **Budget du projet** | | **210 990 €** |
+
+**Qui décide de quoi.** Le chef de projet engage le CBS et le budget risque. Il peut utiliser la
+provision opérationnelle, en surveillant son niveau de consommation. La provision générale ne
+s'utilise qu'avec l'accord du Copil, sur une demande justifiée.
+
+**Ce qu'il faut financer.** Le travail non payé (41 300 €) ne sort pas de la trésorerie. La partie
+à financer vaut donc **169 690 €** (210 990 € − 41 300 €). Par prudence, on suppose que le budget
+risque et les deux provisions (38 620 € en tout) peuvent tous être dépensés.
+
+- Ces 38 620 € ne sont pas prévus dans la v8. Au point bas de l'année 1, la trésorerie est de
+  48 750 €, soit 14 990 € au-dessus de la réserve de 3 mois (33 760 €). Si tout était consommé, elle
+  tomberait à 10 130 €, **23 630 € sous la réserve**.
+- Il faut donc chercher **environ 25 000 € de financement en plus**, en même temps que le
+  remplacement des 48 000 € de prêts d'honneur. Les deux sont des conditions du GO de juin 2027.
+- Une provision qui n'a pas servi à la fin du projet revient en trésorerie et aide à passer le
+  creux de mars 2029.
 
 ## 7. À valider par l'équipe
 
-- Les responsables du WBS (section 3).
-- Les probabilités et les impacts : ce sont des estimations de l'équipe, à revoir à chaque comité
-  de pilotage.
-- La date du jalon GO / NO GO (juin 2027) et sa condition (3 lettres d'intention au moins).
+- Les responsables du WBS (section 3) et les heures par tâche (section 4).
+- Les notes des deux cartographies : à revoir en groupe, comme le demande le cours.
+- Le taux de la provision générale (15 %) et la recherche de 25 000 € de financement en plus.
+- La date du GO / NO GO (juin 2027) et sa condition (3 lettres d'intention au moins).

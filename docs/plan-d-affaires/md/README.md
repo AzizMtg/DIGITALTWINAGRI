@@ -12,7 +12,7 @@ Chaque document existe en Markdown (dossier `md/`) et en PDF (dossier `pdf/`).
 | [Finance](Finance.md) | Règles du cours, prévisionnels successifs, coûts, optimisation des vols, financement de départ |
 | [Juridique](Juridique.md) | Réglementation des drones, contrats, assurances, vente aux structures, données |
 | [Gestion de projet](Gestion%20de%20projet.md) | Équipe, intervenants, dates, demandes des profs, répartition, ce qui reste à faire |
-| [Plan de projet](Plan%20de%20projet.md) | Roadmap, WBS, CBS, risques opérationnels et stratégiques (P × I), provisions et budget du projet |
+| [Plan de projet](Plan%20de%20projet.md) | Lettre de mission, planning directeur et jalons, WBS, CBS en heures, risques stratégiques (1 à 4) et opérationnels (en €), budget avec provisions |
 | [Éthique et environnement](Ethique%20et%20environnement.md) | Le volet transversal à intégrer partout |
 | [Politique SAV](Politique%20SAV.md) | Le service après-vente : engagements, accompagnement, contact, réclamations, données, et ce qui reste à décider |
 | [Contrat de prestation](Contrat%20de%20prestation.md) | Le contrat-cadre avec une structure cliente : service, niveaux de service, prix, paiement, données, responsabilité, résiliation, annexes |
