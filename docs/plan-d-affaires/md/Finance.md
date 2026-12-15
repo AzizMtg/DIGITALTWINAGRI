@@ -246,6 +246,30 @@ secours). Les postes « Estimation » restent à confirmer par devis.
 | Capteurs | Sondes de sol | 350 € × 3 | par nouvelle ferme équipée, amorti 3 ans | Weenat, sonde capacitive |
 | | Abonnement aux données des sondes | 16,50 €/mois | par ferme équipée | Weenat : 16,50 à 50 €/mois |
 
+### Avis d'un professionnel du drone (15/12/2026)
+
+Réponse écrite de Sébastien Cogne à Yasser, après un échange téléphonique. Elle confirme nos
+hypothèses de matériel et de logiciel (prix convertis en HT avec une TVA de 20 %, arrondis à la
+dizaine).
+
+| Poste | Son estimation | Notre prévisionnel | Écart |
+|---|---|---|---|
+| DJI Mavic 3M | 4 070 € TTC, soit ≈ 3 390 € HT | 3 800 € HT | Nous sommes prudents (≈ 410 € de marge) |
+| 2 batteries supplémentaires | 310 à 330 € TTC, soit ≈ 260 à 280 € HT | Kit 3 batteries + hub : 410 € HT | Cohérent |
+| Carte mémoire et accessoires | 50 à 100 € TTC, soit ≈ 40 à 80 € HT | Absent | À ajouter (petit montant) |
+| Logiciel de traitement | DJI Terra ≈ 1 845 € TTC/an, soit ≈ 1 540 € HT ; Pix4Dfields cité en alternative | Pix4Dfields : 1 720 €/an | Cohérent ; DJI Terra un peu moins cher |
+| **Total pour un drone équipé** | **≈ 6 300 à 6 400 € TTC** | | |
+
+Ce qu'il ajoute sur la technique :
+- le Mavic 3M a le **RTK et le capteur d'ensoleillement intégrés** : les données sont géoréférencées
+  et comparables d'un vol à l'autre, ce qui est indispensable pour suivre l'évolution d'une parcelle ;
+- limites : capteurs multispectraux de 5 MP (suffisant pour le suivi agronomique), sensibilité à la
+  lumière et à la météo, autonomie de 43 min au plus ;
+- **les indices (NDVI, NDRE) détectent des anomalies, ils n'identifient pas une maladie ou un
+  parasite** : une vérification sur le terrain reste indispensable. C'est le même message que la
+  chambre d'agriculture de l'Hérault, et il confirme que nos recommandations sont une aide à la
+  décision (zones à aller voir), pas un diagnostic.
+
 ---
 
 ## 4. Étude d'optimisation : combien de drones et de télépilotes (25/11)
