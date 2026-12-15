@@ -141,6 +141,8 @@ est expliqué dans [Finance](Finance.md).
 
 ## 7. Les risques et nos réponses
 
+Analyse refaite le 15/12/2026 sur deux tableaux (opérationnels et stratégiques), avec probabilité, impact, exposition et provisions : voir le [Plan de projet](Plan%20de%20projet.md). Le tableau ci-dessous en est le résumé de départ.
+
 | Risque | Réponse |
 |---|---|
 | Les structures n'ont pas le budget | Étude des payeurs à faire (budget, mode d'achat, décideur) ; analyse d'essai offerte pour convaincre |
