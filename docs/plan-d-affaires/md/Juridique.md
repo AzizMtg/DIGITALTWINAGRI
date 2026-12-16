@@ -49,12 +49,14 @@ Les réponses chiffrées (optimisation, prix, prêt) sont dans [Finance](Finance
 
 ### Les contrats avec les clients
 
+Tous les contrats du projet, avec leurs clauses et des variantes : [Contrats du projet](Contrats%20du%20projet.md).
+
 - **Coopérative ou CUMA** : un contrat-cadre de prestation de services, pour un nombre de fermes et
   d'hectares, sur un an, payé chaque mois ; une annexe par ferme (surfaces, données, calendrier).
   L'engagement d'un an payé au mois évite les résiliations en hiver.
-- **Chambre d'agriculture** : c'est de la commande publique. Sous 40 000 € HT, le marché se passe
-  sans publicité ni mise en concurrence (seuil **à vérifier**) ; au-delà, il faut répondre à un
-  appel d'offres.
+- **Chambre d'agriculture** : c'est de la commande publique. Depuis le 1er avril 2026, sous
+  60 000 € HT (besoin total, reconductions comprises), le marché se passe sans publicité ni mise en
+  concurrence (R2122-8) ; au-delà, il faut répondre à une consultation.
 - **Syndicat** : une convention de partenariat (prescription, tarif adhérent, commission
   éventuelle).
 - **Conditions générales de vente (CGV)** : entre professionnels, elles sont communiquées à qui les

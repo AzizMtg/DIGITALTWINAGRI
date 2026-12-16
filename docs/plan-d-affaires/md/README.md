@@ -16,6 +16,7 @@ Chaque document existe en Markdown (dossier `md/`) et en PDF (dossier `pdf/`).
 | [Éthique et environnement](Ethique%20et%20environnement.md) | Le volet transversal à intégrer partout |
 | [Politique SAV](Politique%20SAV.md) | Le service après-vente : engagements, accompagnement, contact, réclamations, données, et ce qui reste à décider |
 | [Contrat de prestation](Contrat%20de%20prestation.md) | Le contrat-cadre avec une structure cliente : service, niveaux de service, prix, paiement, données, responsabilité, résiliation, annexes |
+| [Contrats du projet](Contrats%20du%20projet.md) | Tous les contrats d'AgriTwin (associés, clients, exploitants, chambre, partenaires, salariés, agronome, fournisseurs) : clauses proposées et autres possibilités de clause |
 | [Charte éthique](Charte%20ethique.md) | Nos dix engagements envers les agriculteurs, les clients, les riverains et l'environnement, et la boucle SAV vers projet |
 | [Outils et prototype](Outils%20et%20prototype.md) | Les fichiers HTML du dépôt : ce qu'ils montrent, comment s'en servir, comment le calcul fonctionne |
 
