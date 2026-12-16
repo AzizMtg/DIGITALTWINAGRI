@@ -1,6 +1,8 @@
 # Contrat-cadre de prestation de services AgriTwin
 
-Modèle du 09/12/2026, version 2 (relue et complétée après comparaison avec des modèles de contrats
+Modèle du 09/12/2026, version 2.1 du 16/12/2026 (plafond de responsabilité, litiges et Annexe 6
+sur les données corrigés après relecture juridique ; voir [Contrats du projet](Contrats%20du%20projet.md)).
+Version 2 relue et complétée après comparaison avec des modèles de contrats
 de prestation drone et de contrats SaaS entre professionnels, la charte Data-Agri et le Code de
 commerce). Contrat entre AgriTwin et une structure cliente (coopérative, CUMA, groupement
 d'agriculteurs). Il reprend les choix du dossier ([Stratégie](Strategie.md),
@@ -76,8 +78,8 @@ l'Exploitant concerné. Les commandes d'options se font par une **Annexe 2** (bo
 
 Le contrat se compose, par ordre de priorité décroissant : du présent document, puis des annexes
 1 (fiche ferme et conditions d'utilisation des données), 2 (bon de commande des options),
-3 (accord de traitement des données personnelles), 4 (politique de SAV) et 5 (attestations
-d'assurance). En cas de contradiction, le document de rang supérieur prévaut.
+3 (accord de traitement des données personnelles), 4 (politique de SAV), 5 (attestations
+d'assurance) et 6 (tableau des traitements de données). En cas de contradiction, le document de rang supérieur prévaut.
 
 Les conditions générales d'achat du Client ne s'appliquent pas, sauf accord écrit du Prestataire.
 
@@ -278,7 +280,11 @@ dans le délai de l'article 4. À défaut, les prix en cours restent applicables
 ## Article 10 - Données
 
 Le Prestataire applique les principes de la charte Data-Agri (FNSEA et JA) sur l'utilisation des
-données agricoles.
+données agricoles. L'**Annexe 6** précise, pour chaque traitement, les données concernées, la
+finalité, la base légale, les destinataires, la durée de conservation et le rôle de chaque Partie
+(responsable de traitement, sous-traitant). Les données relatives aux parcelles sont des données
+personnelles lorsqu'elles se rapportent à une personne physique identifiée ou identifiable,
+directement ou indirectement (exploitant individuel, associé de GAEC…).
 
 ### 10.1 Maîtrise des données par l'Exploitant
 
@@ -297,8 +303,11 @@ données agricoles.
 ### 10.2 Amélioration des modèles
 
 Le Prestataire n'utilise les données d'une ferme pour améliorer ses modèles d'IA que si
-l'Exploitant l'a **expressément accepté** dans l'Annexe 1, et uniquement sous forme de données
-agrégées et anonymes. Cet accord peut être retiré à tout moment, sans effet sur le Service.
+l'Exploitant l'a **expressément accepté** dans l'Annexe 1, par une case distincte et facultative,
+et uniquement sous forme de données agrégées et anonymes. Cet accord peut être retiré à tout
+moment, sans effet sur le Service. Les données reçues par le Prestataire en qualité de
+sous-traitant du Client ne sont jamais réutilisées pour son propre compte sans l'autorisation
+écrite du Client et la vérification préalable que cette réutilisation est licite.
 
 ### 10.3 Stockage, conservation et restitution
 
@@ -358,13 +367,16 @@ rembourse les sommes payées pour la période non exécutée.
 - Le Prestataire est tenu d'une **obligation de moyens**. Les recommandations sont une aide à la
   décision : l'Exploitant reste seul responsable de ses choix de conduite, de traitement et de
   récolte.
-- Le Prestataire n'est pas responsable des dommages indirects (perte de récolte, perte de chiffre
-  d'affaires, perte de chance), ni des conséquences d'une décision prise sur la base d'une
-  recommandation marquée « estimée » ou « simulée » ou d'un niveau de confiance faible.
-- Hors faute lourde ou dolosive, hors dommages corporels et hors manquement aux articles 10 et 15,
-  la responsabilité totale du Prestataire est **plafonnée au montant HT payé par le Client au
-  cours des 12 derniers mois**. Ce plafond ne prive pas le Client de toute contrepartie : les avoirs
-  de l'article 6 restent dus.
+- Le Prestataire ne répond pas des dommages indirects, ni des conséquences d'une décision prise
+  sur la base d'une recommandation marquée « estimée » ou « simulée » ou d'un niveau de confiance
+  faible. Cette exclusion ne s'applique pas en cas de faute lourde ou dolosive, ni lorsqu'elle
+  prive de sa substance une obligation essentielle du Prestataire.
+- Hors dol ou faute lourde, hors dommages corporels et hors manquement aux articles 10 et 15,
+  la responsabilité totale du Prestataire pour les dommages directs est **plafonnée au prix annuel
+  HT dû par le Client pour la campagne en cours** (surface inscrite × prix à l'hectare), quel que
+  soit le montant déjà payé. Le plafond ne s'applique pas lorsqu'il priverait de sa substance une
+  obligation essentielle du Prestataire (Code civil, article 1170). Les avoirs de l'article 6
+  restent dus en plus de ce plafond.
 - **Dommages causés par le drone au sol** : le Prestataire, exploitant du drone, en est responsable
   de plein droit (Code des transports, L6131-2) ; le plafond ci-dessus ne s'applique pas à ces
   dommages.
@@ -474,9 +486,11 @@ En cas de désaccord, les Parties cherchent d'abord une solution amiable pendant
 compter de la demande écrite de l'une d'elles, le cas échéant avec un médiateur choisi d'un commun
 accord.
 
-À défaut, le litige est porté devant les **tribunaux compétents de Limoges**. Lorsque les deux
-Parties sont commerçantes, le tribunal de commerce de Limoges est seul compétent (article 48 du
-Code de procédure civile).
+Cette démarche amiable n'empêche pas une Partie de demander en justice une mesure urgente ou
+conservatoire.
+
+À défaut d'accord amiable, le litige est porté devant la **juridiction matériellement et
+territorialement compétente selon les règles de droit commun**.
 
 ---
 
@@ -532,3 +546,19 @@ La [Politique SAV](Politique%20SAV.md) en vigueur à la signature.
 Attestations en cours de validité : responsabilité civile aéronautique (télépilotes désignés,
 montant garanti par sinistre : .................... €), responsabilité civile professionnelle
 (montant : .................... €), assurance casse du matériel.
+
+## Annexe 6 - Tableau des traitements de données
+
+| Traitement | Données | Finalité | Base légale (RGPD, art. 6) | Rôle du Prestataire | Rôle du Client | Destinataires | Conservation |
+|---|---|---|---|---|---|---|---|
+| Gestion du contrat et facturation | Coordonnées des représentants du Client, contrats, factures | Exécuter et facturer le contrat | Intérêt légitime (relation commerciale) ; obligation légale (comptabilité) | Responsable de traitement | Responsable de traitement distinct pour sa propre gestion | Expert-comptable, hébergeur | Durée du contrat, puis archivage pendant la prescription ; factures et pièces comptables 10 ans après la clôture de l'exercice |
+| Inscription des fermes | Coordonnées des Exploitants et conseillers transmises par le Client | Ouvrir le suivi des fermes inscrites | Celle du Client (il la documente) | Sous-traitant du Client (Annexe 3) | Responsable de traitement | Hébergeur | Durée du contrat |
+| Comptes de l'Application | Identifiants, journal des connexions | Donner accès, sécuriser | Exécution du contrat si la personne y est partie ; sinon intérêt légitime, après mise en balance documentée | Responsable de traitement | Aucun | Hébergeur | Durée du compte ; journaux 1 an |
+| Vols et images | Images multispectrales, géolocalisation des parcelles, date des vols | Suivi des cultures, alertes, jumeau numérique | Exécution du contrat si la personne y est partie ; sinon intérêt légitime, après mise en balance documentée | Responsable de traitement | Aucun | Télépilotes prestataires, hébergeur | Images brutes 3 ans ; jumeau numérique : contrat + 1 an |
+| Accès du Client aux résultats | Résultats de la ferme, selon le choix de l'Annexe 1 | Pilotage par la structure | Consentement de l'Exploitant (Annexe 1), retirable | Responsable de traitement | Destinataire, responsable de son propre usage | Client | Tant que l'accord n'est pas retiré |
+| Préparation des données d'entraînement | Images et résultats sélectionnés, puis agrégés et anonymisés | Préparer l'amélioration des modèles | Consentement distinct et facultatif (Annexe 1), retirable à tout moment | Responsable de traitement | Aucun | Aucun | Copies de travail jusqu'à l'anonymisation ou au retrait du consentement, au premier des deux |
+| Entraînement des modèles | Données agrégées et réellement anonymisées | Entraîner les modèles d'IA | Hors RGPD (données anonymes) ; un retrait ne peut plus viser une contribution déjà anonymisée | - | Aucun | Aucun | Durée de vie du modèle |
+| Support (SAV) | Demandes, échanges, pièces jointes | Répondre aux demandes | Exécution du contrat si la personne y est partie ; sinon intérêt légitime | Responsable de traitement | Aucun | Aucun | 3 ans après la clôture de la demande |
+
+Les durées sont à confirmer avec le registre des traitements du Prestataire. Les sous-traitants
+ultérieurs et le lieu d'hébergement sont ceux de l'Annexe 3.

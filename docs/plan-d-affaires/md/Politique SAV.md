@@ -172,10 +172,12 @@ licence : piste abandonnée.)
 
 **Validé (09/12/2026)** :
 - réclamation formelle : **par écrit au responsable du SAV**, réponse écrite **sous 15 jours** ;
-- responsabilité plafonnée au **montant HT payé sur les 12 derniers mois**, sauf dommages causés
-  par le drone au sol (article 12 du contrat) ;
+- responsabilité plafonnée au **prix annuel HT dû pour la campagne en cours** (corrigé le 16/12),
+  sous réserve de toutes les exceptions de l'article 12 du contrat (drone au sol, dol, faute
+  lourde, dommages corporels, obligation essentielle) ;
 - désaccord : 30 jours de recherche d'une solution amiable, éventuellement avec un médiateur, puis
-  tribunaux de Limoges (article 23 du contrat).
+  la juridiction compétente selon les règles de droit commun (article 23 du contrat, corrigé le
+  16/12).
 
 **À vérifier** : recours en cas de désaccord avec un agriculteur. Si un agriculteur peut être
   assimilé à un consommateur (question encore ouverte, [Juridique](Juridique.md), section 3), un

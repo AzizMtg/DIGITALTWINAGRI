@@ -120,8 +120,9 @@ qui limitent la responsabilité.
 
 ### 5.1 Responsabilité civile
 
-- **Envers le client** (contractuelle) : obligation de moyens, plafond égal au montant payé sur les
-  12 derniers mois, pas de dommages indirects ([Contrat de prestation](Contrat%20de%20prestation.md),
+- **Envers le client** (contractuelle) : obligation de moyens, plafond égal au prix annuel HT dû
+  pour la campagne (corrigé le 16/12 : un plafond sur les sommes déjà payées était quasi nul en
+  début de contrat), pas de dommages indirects ([Contrat de prestation](Contrat%20de%20prestation.md),
   article 12). Ce plafond ne joue pas en cas de faute lourde ou de dol.
 - **Envers les tiers** : l'exploitant du drone est responsable de plein droit des dommages causés
   au sol (Code des transports, L6131-2), même sans faute.

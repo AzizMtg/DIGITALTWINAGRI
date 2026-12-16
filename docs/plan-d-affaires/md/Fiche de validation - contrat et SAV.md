@@ -26,7 +26,7 @@ Pour chaque ligne : cocher **OK**, ou écrire la nouvelle valeur. Sources : [Con
 | 15 | Prix de la formation des techniciens | ........ € HT la journée (avec la licence) | art. 7 | ☐ | |
 | | **Contrat** | | | | |
 | 16 | Durée et renouvellement | 12 mois ferme, reconduction tacite, préavis 3 mois | art. 4, § 9 | ☐ | |
-| 17 | Plafond de responsabilité | Montant HT payé sur les 12 derniers mois (hors drone au sol) | art. 12, § 7 | ☐ | |
+| 17 | Plafond de responsabilité | Montant HT payé sur les 12 derniers mois (hors drone au sol). **Remplacé le 16/12** par le prix annuel HT dû pour la campagne en cours, sous réserve de toutes les exceptions de l'article 12, après relecture juridique | art. 12, § 7 | ☐ | |
 | | **Données** | | | | |
 | 18 | Conservation | Images brutes 3 ans ; jumeau : durée du contrat + 1 an | art. 10.3, § 8 | ☐ | |
 | 19 | Restitution en fin de contrat | 30 jours après la demande, GeoTIFF et CSV | art. 10.3, § 8 | ☐ | |

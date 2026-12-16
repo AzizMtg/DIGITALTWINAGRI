@@ -112,8 +112,8 @@ colonnes sont les possibilités écartées ou à garder en réserve pour une né
 
 | Possibilité | Avantage | Inconvénient |
 |---|---|---|
-| Contrat actuel : plafond = sommes **payées** sur 12 mois, hors dommages corporels, faute lourde et dommages causés par le drone (art. 12) | Risque connu et assurable | Au début du contrat, presque rien n'a été payé : le plafond est quasi nul, donc contestable. Une clause qui vide l'obligation essentielle de sa substance est réputée non écrite (article 1170) |
-| **Proposé : plafond = prix annuel HT dû pour la campagne, hors dommages corporels, dommages causés par le drone, dol et faute lourde ; les avoirs restent dus en plus** | Plafond réel dès le 1er mois, toujours assurable | Un peu plus de risque pour nous ; à reporter dans l'article 12 du contrat |
+| Ancienne version : plafond = sommes **payées** sur 12 mois, hors dommages corporels, faute lourde et dommages causés par le drone (art. 12) | Risque connu et assurable | Au début du contrat, presque rien n'a été payé : le plafond est quasi nul, donc contestable. Une clause qui vide l'obligation essentielle de sa substance est réputée non écrite (article 1170) |
+| **Retenu (v2.1, art. 12) : plafond = prix annuel HT dû pour la campagne, hors dommages corporels, dommages causés par le drone, dol et faute lourde ; les avoirs restent dus en plus** | Plafond réel dès le 1er mois, toujours assurable | Un peu plus de risque pour nous |
 | Plafond fixe (par exemple 10 000 € par sinistre) | Simple à assurer | Disproportionné pour une petite CUMA |
 | Plafond égal au montant garanti par l'assurance RC pro | Le client est couvert au maximum | Dépend du contrat d'assurance, qu'il faut annexer |
 | Aucune limitation | Rassure le client | Une erreur d'analyse sur 500 ha peut couler la société |
@@ -124,7 +124,7 @@ colonnes sont les possibilités écartées ou à garder en réserve pour une né
 |---|---|---|
 | **Retenu : l'exploitant garde la maîtrise de ses données ; usage anonymisé pour améliorer l'IA, refus possible** (art. 10) | Conforme à la charte Data-Agri, argument de confiance | On ne peut pas revendre les données |
 | La structure (coopérative) a accès aux données de toutes ses fermes | La coopérative paie et veut voir | L'exploitant doit l'accepter ferme par ferme (Annexe 1), sinon conflit |
-| **À ajouter dans tous les cas : une annexe « données »** | Dit, pour chaque traitement, quelles données, pour quoi, sur quelle base légale, qui y accède, combien de temps, et qui est responsable (AgriTwin, la structure, l'exploitant). Quand AgriTwin traite pour le compte d'un autre, accord de sous-traitance (RGPD, article 28) | Un travail de rédaction en plus, mais obligatoire dès que des données personnelles sont en jeu (une parcelle rattachée à un agriculteur en est une) |
+| **Fait (v2.1, Annexe 6) : une annexe « données »** | Dit, pour chaque traitement, quelles données, pour quoi, sur quelle base légale, qui y accède, combien de temps, et qui est responsable (AgriTwin, la structure, l'exploitant). Quand AgriTwin traite pour le compte d'un autre, accord de sous-traitance (RGPD, article 28) | Un travail de rédaction en plus, mais obligatoire dès que des données personnelles sont en jeu (une parcelle rattachée à un agriculteur en est une) |
 | AgriTwin peut revendre des statistiques agrégées | Revenu en plus | Contraire à notre charte éthique ; perte de confiance |
 | Données détruites dès la fin du contrat | Maximum de protection | L'exploitant perd son historique s'il revient |
 
@@ -141,8 +141,8 @@ colonnes sont les possibilités écartées ou à garder en réserve pour une né
 
 | Possibilité | Avantage | Inconvénient |
 |---|---|---|
-| Contrat actuel : 30 jours d'amiable, puis tribunaux de Limoges (art. 23) | Proche de chez nous | Une clause qui choisit le tribunal n'est valable qu'entre **commerçants** (Code de procédure civile, article 48). Une coopérative agricole, une CUMA ou un agriculteur ne le sont pas : la clause serait réputée non écrite |
-| **Proposé : 30 jours d'amiable, puis le tribunal compétent selon les règles ordinaires** | Valable dans tous les cas | Le procès peut avoir lieu chez le client (Guéret pour la Creuse) ; à reporter dans l'article 23 |
+| Ancienne version : 30 jours d'amiable, puis tribunaux de Limoges | Proche de chez nous | Une clause qui choisit le tribunal n'est valable qu'entre **commerçants** (Code de procédure civile, article 48). Une coopérative agricole, une CUMA ou un agriculteur ne le sont pas en général : la clause serait réputée non écrite |
+| **Retenu (v2.1, art. 23) : 30 jours d'amiable, puis le tribunal compétent selon les règles ordinaires** | Valable dans tous les cas | Le procès peut avoir lieu chez le client (Guéret pour la Creuse) |
 | **Médiation obligatoire** avant tout procès (médiateur de la chambre de commerce) | Moins cher et plus rapide qu'un procès | Allonge le délai si l'autre partie est de mauvaise foi |
 | Arbitrage | Confidentiel | Beaucoup trop cher pour des contrats de 3 000 à 15 000 € par an |
 
@@ -513,9 +513,8 @@ précis et on garde la preuve.
 5. Associés salariés : CDI avec aménagement du temps de travail (il faut un accord collectif) ou
    heures supplémentaires payées ?
 6. Agronome : indépendant payé à la visite (retenu) ou convention avec la chambre ?
-7. Reporter dans le [Contrat de prestation](Contrat%20de%20prestation.md) les trois corrections
-   proposées : plafond de responsabilité sur le prix annuel dû (2.6), clause des litiges sans
-   tribunal imposé (2.9), annexe « données » (2.7).
+7. Fait le 16/12 : les trois corrections sont reportées dans le [Contrat de prestation](Contrat%20de%20prestation.md)
+   (version 2.1 : article 12, article 23, Annexe 6).
 
 ## Sources
 
