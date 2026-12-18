@@ -1,17 +1,16 @@
 # Contrat-cadre de prestation de services AgriTwin
 
-Modèle du 09/12/2026, version 2.1 du 16/12/2026 (plafond de responsabilité, litiges et Annexe 6
-sur les données corrigés après relecture juridique ; voir [Contrats du projet](Contrats%20du%20projet.md)).
-Version 2 relue et complétée après comparaison avec des modèles de contrats
-de prestation drone et de contrats SaaS entre professionnels, la charte Data-Agri et le Code de
-commerce). Contrat entre AgriTwin et une structure cliente (coopérative, CUMA, groupement
-d'agriculteurs). Il reprend les choix du dossier ([Stratégie](Strategie.md),
-[Juridique](Juridique.md), [Marketing](Marketing.md), [Politique SAV](Politique%20SAV.md)).
+Modèle du 09/12/2026, version 2.1 du 16/12/2026, **version 3.0 du 18/12/2026 : adaptée au suivi de
+la vigne dans l'Hérault** (cave coopérative cliente, 100 €/ha, 12 passages d'avril à septembre dont
+10 garantis, facturation en six mensualités, options coaching et agronome retirées, sondes sur devis).
+Contrat entre AgriTwin et une structure cliente (cave coopérative, union de caves, cave particulière
+ou domaine). Il reprend les choix du rapport du plan d'affaires V2 et du dossier
+([Juridique](Juridique.md), [Contrats du projet](Contrats%20du%20projet.md), [Politique SAV](Politique%20SAV.md)).
 
 Conventions :
 - **........** : information propre au client ou à la société, à remplir à la signature.
-- Les valeurs de service (délais, vols garantis, plafonds, durées) ont été validées par l'équipe le
-  09/12/2026 ([fiche de validation](Fiche%20de%20validation%20-%20contrat%20et%20SAV.md)).
+- Les valeurs de service (délais, passages garantis, plafonds, durées) ont été validées par l'équipe le
+  09/12/2026 puis adaptées à la vigne le 18/12/2026 ([fiche de validation](Fiche%20de%20validation%20-%20contrat%20et%20SAV.md)).
 
 Ce modèle doit être relu par un juriste avant tout usage réel. Pour une **chambre d'agriculture**,
 il ne s'applique pas tel quel : c'est un marché public (voir l'article 22).
@@ -23,7 +22,7 @@ Retour à l'[accueil du dossier](README.md).
 ## Entre les soussignés
 
 **AgriTwin**, société par actions simplifiée au capital de .................... €, immatriculée au
-RCS de Limoges sous le numéro ...................., dont le siège est ...................., enregistrée
+RCS de .................... sous le numéro ...................., dont le siège est ...................., enregistrée
 comme exploitant d'aéronefs sans équipage à bord auprès de la DGAC (AlphaTango) sous le numéro
 ...................., représentée par ...................., en qualité de président,
 ci-après « **le Prestataire** » ;
@@ -31,7 +30,7 @@ ci-après « **le Prestataire** » ;
 et
 
 **....................** (nom de la structure), .................... (forme juridique : société
-coopérative agricole, CUMA…), immatriculée sous le numéro ...................., dont le siège est
+coopérative agricole, SCEA, SAS…), immatriculée sous le numéro ...................., dont le siège est
 ...................., représentée par ...................., en qualité de ...................., dûment
 habilité,
 ci-après « **le Client** » ;
@@ -40,44 +39,52 @@ ensemble « les Parties ».
 
 ## Préambule
 
-Le Prestataire propose un service de suivi des cultures et des prairies par drone multispectral,
-analyse des images par intelligence artificielle et jumeau numérique de chaque exploitation, avec
-alertes et recommandations dans une application.
+Le Prestataire propose un service de suivi de la vigne par drone multispectral : survol régulier des
+parcelles, analyse des images, jumeau numérique de chaque exploitation et alertes qui signalent, dans
+une application, les zones à vérifier sur place.
 
-Le Client souhaite faire bénéficier de ce service les exploitations agricoles de ses adhérents
-(ci-après « **les Exploitants** »), qu'il paie pour leur compte. Les Exploitants ne paient rien au
-Prestataire et restent seuls décideurs de la conduite de leurs cultures.
+Le Client souhaite faire bénéficier de ce service les vignerons qui lui apportent leur récolte ou dont
+il conduit le vignoble (ci-après « **les Exploitants** »), et le paie pour leur compte. Les
+Exploitants ne paient rien au Prestataire et restent seuls décideurs de la conduite de leurs vignes.
+Le technicien viticole du Client vérifie sur place les zones signalées et conseille les Exploitants.
 
-Le Client a bénéficié d'une analyse d'essai gratuite et déclare avoir reçu, avant la signature,
-une information suffisante sur le Service, ses limites (météo, réglementation des drones) et son
-prix. Les Parties déclarent avoir négocié les clauses du présent contrat.
+Le Client a bénéficié d'un essai gratuit et déclare avoir reçu, avant la signature, une information
+suffisante sur le Service, ses limites (météo, réglementation des drones, absence de diagnostic) et
+son prix. Les Parties déclarent avoir négocié les clauses du présent contrat.
 
 ---
 
 ## Article 1 - Définitions
 
 - **Service** : l'ensemble des prestations décrites à l'article 3.
-- **Ferme suivie** : exploitation d'un Exploitant inscrite dans une **Annexe 1** (fiche ferme).
-- **Surface suivie** : surface, en hectares, des parcelles listées dans l'Annexe 1 de chaque ferme.
-- **Saison de vol** : du 1er mars au 30 septembre de chaque année.
-- **Vol** : survol des parcelles d'une ferme suivie et prise d'images multispectrales.
+- **Exploitation suivie** : exploitation d'un Exploitant inscrite dans une **Annexe 1** (fiche
+  d'exploitation).
+- **Surface suivie** : surface, en hectares, des parcelles de vigne listées dans l'Annexe 1 de chaque
+  exploitation. Seules les parcelles d'au moins 1 ha peuvent être inscrites.
+- **Campagne** : du 1er avril au 30 septembre de chaque année.
+- **Passage** : survol des parcelles d'une exploitation suivie et prise d'images multispectrales.
+  Un passage est **exploitable** quand ses images couvrent les parcelles et permettent la mise à
+  jour du jumeau numérique.
+
 - **Jour volable** : jour où la météo et la réglementation permettent le vol (vent sous 12 m/s,
   absence de pluie, visibilité suffisante, vol de jour).
 - **Application** : le logiciel en ligne du Prestataire, accessible au Client et aux Exploitants.
-- **Données de la ferme** (« données agricoles » au sens de la charte Data-Agri) : images brutes,
-  mesures, indices, jumeau numérique et recommandations propres à une ferme suivie.
-- **Données agrégées** : données issues de plusieurs fermes, rendues anonymes, qui ne permettent
-  pas de retrouver une ferme ni un Exploitant.
+- **Données de l'exploitation** (« données agricoles » au sens de la charte Data-Agri) : images
+  brutes, mesures, indices, jumeau numérique et alertes propres à une exploitation suivie.
+- **Données agrégées** : données issues de plusieurs exploitations, rendues anonymes, qui ne
+  permettent pas de retrouver une exploitation ni un Exploitant.
+- **Alerte** : signalement d'une zone dont la vigueur s'écarte du reste de la parcelle ou baisse
+  depuis le passage précédent. Une alerte n'est ni un diagnostic ni un conseil.
 - **Jour ouvré** : du lundi au vendredi, hors jours fériés.
 
 ## Article 2 - Objet et documents contractuels
 
 Le présent contrat fixe les conditions dans lesquelles le Prestataire fournit le Service au Client
-pour les fermes suivies. Chaque ferme est ajoutée par une Annexe 1 signée par le Client et
-l'Exploitant concerné. Les commandes d'options se font par une **Annexe 2** (bon de commande).
+pour les exploitations suivies. Chaque exploitation est ajoutée par une Annexe 1 signée par le Client
+et l'Exploitant concerné. Les commandes d'options se font par une **Annexe 2** (bon de commande).
 
 Le contrat se compose, par ordre de priorité décroissant : du présent document, puis des annexes
-1 (fiche ferme et conditions d'utilisation des données), 2 (bon de commande des options),
+1 (fiche d'exploitation et conditions d'utilisation des données), 2 (bon de commande des options),
 3 (accord de traitement des données personnelles), 4 (politique de SAV), 5 (attestations
 d'assurance) et 6 (tableau des traitements de données). En cas de contradiction, le document de rang supérieur prévaut.
 
@@ -87,37 +94,47 @@ Les conditions générales d'achat du Client ne s'appliquent pas, sauf accord é
 
 ### 3.1 Service inclus dans l'abonnement
 
-1. **Vols** : un vol toutes les deux semaines pendant la saison de vol, soit 15 vols prévus par
-   ferme et par an, avec un drone multispectral (type DJI Mavic 3M).
-2. **Analyse** : traitement des images par IA, calcul d'indices de végétation, mise à jour du
-   jumeau numérique de la ferme.
-3. **Application** : alertes (anomalies détectées par le drone, météo, prix), recommandations et
-   résumé hebdomadaire. Chaque recommandation indique sa priorité, sa raison, les données utilisées
-   et un niveau de confiance ; chaque valeur est étiquetée « mesurée », « estimée » ou « simulée ».
-4. **Prise en main** : formation du conseiller technique du Client et des Exploitants au démarrage,
-   1 séance de 2 h sur place par structure, puis 1 séance de 1 h en visio par ferme. Elle comprend
-   une information claire de chaque Exploitant sur ses droits sur ses données (article 10).
-5. **Bilan de campagne** : remis au Client entre octobre et février, avec le nombre de vols
-   réalisés, les principales alertes et les indicateurs de l'article 6.
+1. **Passages** : deux passages par mois pendant la campagne, soit **12 passages prévus** par
+   exploitation et par campagne complète, avec un drone multispectral (type DJI Mavic 3M), selon un
+   plan de vol fixe pour que deux passages restent comparables.
+2. **Analyse** : assemblage et contrôle des images, calcul d'indices de végétation (NDVI, NDRE) après
+   retrait du sol entre les rangs, comparaison avec le passage précédent et mise à jour du jumeau
+   numérique de l'exploitation. Une personne du Prestataire relit chaque résultat avant publication.
+3. **Application** : alertes sur les zones à vérifier et historique daté de chaque parcelle. Chaque
+   alerte indique la zone, sa surface, son évolution, les données utilisées et un niveau de
+   confiance ; chaque valeur est étiquetée « mesurée », « estimée » ou « simulée ». Le nombre
+   d'alertes est limité aux zones les plus nettes.
+4. **Prise en main** : formation du technicien viticole du Client et des Exploitants au démarrage,
+   1 séance de 2 h sur place par structure, puis 1 séance de 1 h en visio par exploitation sur
+   demande. Elle comprend une information claire de chaque Exploitant sur ses droits sur ses données
+   (article 10).
+5. **Bilan de campagne** : remis au Client entre octobre et décembre, avec le nombre de passages
+   réalisés, les principales alertes et la suite donnée par le technicien, et les indicateurs de
+   l'article 6.
 6. **Veille et mises à jour** de l'Application.
 7. **Support** dans les conditions de l'article 6.
 
-### 3.2 Options payantes (Annexe 2)
+### 3.2 Option sur devis (Annexe 2)
 
-- **Capteurs de sol** : trois sondes par ferme équipée, installées et entretenues par le
-  Prestataire, avec la transmission de leurs données dans l'Application.
-- **Coaching** : accompagnement de l'Exploitant, un rendez-vous par mois, un sur deux en visio.
+- **Sondes de sol** : sondes d'humidité installées et entretenues par le Prestataire sur les
+  parcelles choisies, avec la transmission de leurs données dans l'Application. Elles complètent le
+  drone, qui ne mesure pas directement le manque d'eau. Le prix est fixé par devis.
 
-Chaque option peut être choisie ferme par ferme : l'Exploitant peut en prendre une, plusieurs ou
-aucune, et le Prestataire lui indique ce que chaque choix change dans le Service.
+L'option peut être choisie exploitation par exploitation, et le Prestataire indique à l'Exploitant ce
+qu'elle change dans le Service.
 
 ### 3.3 Ce que le Service ne comprend pas
 
-- aucune **garantie de rendement** ni de résultat agronomique : cela relève de l'assurance ;
-- aucune **pulvérisation** ni intervention sur les cultures ;
-- aucune décision à la place de l'Exploitant : l'Application recommande, l'Exploitant décide ;
-- aucun conseil phytosanitaire au sens de la réglementation (conseil stratégique ou spécifique à
-  l'utilisation des produits phytopharmaceutiques) ;
+- aucun **diagnostic** : une alerte signale une anomalie de vigueur sans en donner la cause
+  (maladie, manque d'eau, sol, grêle) ; seule la vérification sur place permet de conclure ;
+- aucun **conseil phytosanitaire** au sens de la réglementation : aucune alerte ne nomme un produit
+  ni une dose ;
+- aucune **mesure directe du manque d'eau** sans l'option sondes ;
+- aucune **garantie de rendement**, de qualité de la vendange ni de résultat agronomique ;
+- aucune **pulvérisation** ni intervention sur les vignes ;
+- aucune décision à la place de l'Exploitant ou du technicien du Client ;
+- aucune participation aux prospections officielles de la flavescence dorée, que le Service ne
+  remplace pas ;
 - aucune formation des techniciens du Client en dehors de la prise en main.
 
 ### 3.4 Évolution du Service
@@ -128,7 +145,8 @@ Service ou modification du contrat suppose un avenant signé des deux Parties (a
 
 ## Article 4 - Durée
 
-Le contrat prend effet le .................... pour une durée ferme de **12 mois**.
+Le contrat prend effet le .................... pour une durée ferme de **12 mois**, qui comprend une
+campagne d'avril à septembre.
 
 Il est ensuite renouvelé par tacite reconduction pour des périodes de 12 mois, sauf dénonciation
 par l'une des Parties par lettre recommandée avec accusé de réception (ou courrier électronique
@@ -153,20 +171,24 @@ Le Prestataire s'engage à :
 - respecter la vie privée des tiers : les prises de vue visent les seules parcelles, et aucune
   image de personne ou d'habitation n'est exploitée ni diffusée ;
 - maintenir au moins un **drone de secours** pour assurer la continuité du Service ;
-- prévenir l'Exploitant de chaque vol prévu, reporté ou annulé par l'Application et par SMS,
+- organiser ses tournées pour tenir le rythme de deux passages par mois ;
+- prévenir l'Exploitant de chaque passage prévu, reporté ou annulé par l'Application et par SMS,
   au moins 24 h avant le vol ;
 - entrer sur les parcelles uniquement pour le décollage et l'atterrissage, aux endroits indiqués
-  dans l'Annexe 1, et ne causer aucun dommage aux cultures ni aux animaux ;
+  dans l'Annexe 1, et ne causer aucun dommage aux vignes, aux palissages ni aux installations ;
+- ne pas survoler les personnes présentes dans les rangs, qui sont écartées après la prévenance ;
 - souscrire et maintenir les assurances de l'article 12.
 
 ### 5.2 Obligations du Client
 
 Le Client s'engage à :
 - payer le prix dans les conditions de l'article 8 ;
-- recueillir l'accord écrit de chaque Exploitant avant d'inscrire sa ferme (signature de l'Annexe 1) ;
-- désigner un **référent** (en principe son conseiller technique), interlocuteur du Prestataire ;
-- informer le Prestataire sans délai de toute modification d'une ferme suivie (vente de parcelle,
-  changement de culture, départ de l'Exploitant) ;
+- recueillir l'accord écrit de chaque Exploitant avant d'inscrire son exploitation (signature de l'Annexe 1) ;
+- désigner un **référent** (en principe son technicien viticole), interlocuteur du Prestataire ;
+- faire vérifier sur place, par son technicien, les zones signalées par les alertes, dans la mesure
+  de ses moyens ;
+- informer le Prestataire sans délai de toute modification d'une exploitation suivie (vente,
+  arrachage ou plantation de parcelle, départ de l'Exploitant) ;
 - garder confidentiels les identifiants d'accès à l'Application et prévenir le Prestataire de toute
   utilisation non autorisée ;
 - ne pas revendre ni mettre l'Application à la disposition de tiers autres que ses Exploitants.
@@ -174,28 +196,34 @@ Le Client s'engage à :
 ### 5.3 Engagements demandés aux Exploitants (Annexe 1)
 
 En signant l'Annexe 1, l'Exploitant autorise le survol et l'accès aux points de décollage, signale
-les zones sensibles (animaux, lignes électriques, bâtiments, habitations), fait ses choix sur
-l'usage de ses données (article 10) et reste libre de suivre ou non les recommandations.
+les zones sensibles (lignes électriques, bâtiments, habitations, personnes travaillant dans les
+rangs), fait ses choix sur l'usage de ses données (article 10) et reste libre de donner suite ou non
+aux alertes.
 
 ## Article 6 - Niveaux de service
 
-### 6.1 Vols
+### 6.1 Passages
 
-- Un vol reporté pour une raison non imputable au Prestataire (météo, interdiction de vol,
-  demande de l'Exploitant) est **rattrapé au premier jour volable suivant**, dans la limite de
-  7 jours ouvrés.
-- Un vol manqué par la faute du Prestataire (panne, absence de télépilote) est rattrapé dans les
+- Un passage reporté pour la météo, une interdiction de vol ou une demande de l'Exploitant est
+  **rattrapé au premier jour volable suivant**, dans la limite de 7 jours ouvrés.
+- Un passage manqué par la faute du Prestataire (panne, absence de télépilote) est rattrapé dans les
   3 jours ouvrés qui suivent le premier jour volable.
-- **Nombre minimal garanti** : 12 vols par ferme et par saison. En dessous, et si l'écart vient du
-  Prestataire, le Client reçoit un avoir égal à 1/15 du prix annuel de l'abonnement de la ferme
-  pour chaque vol manquant.
-- Les reports dus à la météo ne donnent lieu à aucun avoir : sur la saison, environ 58 % des jours
-  sont volables à Limoges (Météo-France).
+- **Nombre minimal garanti** : 10 passages exploitables par exploitation et par campagne complète.
+  Si, au 30 septembre, moins de 10 passages exploitables ont été réalisés, le Client reçoit en
+  octobre un **avoir égal à 1/12 du prix annuel** de l'exploitation pour chaque passage manquant
+  sous ce seuil.
+- L'avoir n'est pas dû en cas de force majeure (article 16), d'interdiction de vol décidée par une
+  autorité ou de fait du Client ou de l'Exploitant (accès refusé, parcelle non signalée). Une météo
+  défavorable ordinaire ne libère pas le Prestataire : l'écart entre 12 passages prévus et 10
+  garantis sert à l'absorber. Sur la campagne, environ 70 % des jours sont volables dans l'Hérault
+  (hypothèse à confirmer avec les données de Météo-France).
+- En campagne partielle (article 9), la garantie porte sur les 10/12 des passages restants,
+  arrondis à l'entier inférieur.
 
 ### 6.2 Résultats et Application
 
-- Mise à jour du jumeau numérique et des alertes : 72 h au plus après chaque vol.
-- Disponibilité de l'Application : 99 % pendant la saison de vol, 97 % hors saison, mesurée chaque
+- Mise à jour du jumeau numérique et des alertes : 72 h au plus après la fin du dernier vol du passage.
+- Disponibilité de l'Application : 99 % pendant la campagne, 97 % le reste de l'année, mesurée chaque
   mois par le Prestataire, hors maintenance programmée annoncée 48 h à l'avance et hors cas de
   force majeure.
 - Si la disponibilité d'un mois est inférieure à l'engagement, le Client reçoit, à sa demande, un
@@ -205,13 +233,13 @@ l'usage de ses données (article 10) et reste libre de suivre ou non les recomma
 ### 6.3 Support
 
 Canaux : e-mail ...................., téléphone ...................., formulaire dans
-l'Application. Horaires : jours ouvrés de 8 h à 18 h, samedi de 8 h à 12 h pendant la saison de
-vol.
+l'Application. Horaires : jours ouvrés de 8 h à 18 h, samedi de 8 h à 12 h pendant la
+campagne.
 
 | Niveau | Exemple | Première réponse | Résolution visée |
 |---|---|---|---|
 | Urgent | Alerte manifestement fausse avant une décision de traitement | 4 h ouvrées | 1 jour ouvré |
-| Important | Vol manqué, Application inaccessible | 1 jour ouvré | 3 jours ouvrés |
+| Important | Passage manqué, Application inaccessible | 1 jour ouvré | 3 jours ouvrés |
 | Normal | Question d'utilisation, demande de bilan | 2 jours ouvrés | 5 jours ouvrés |
 
 Les questions de contrat et de facturation sont traitées avec le Client, jamais avec l'Exploitant.
@@ -221,7 +249,7 @@ répond par écrit sous **15 jours**. Si la réponse ne convient pas, l'article 
 
 ### 6.4 Indicateurs
 
-Le bilan de campagne indique : la part des vols réalisés dans les délais, le délai moyen de
+Le bilan de campagne indique : la part des passages réalisés dans leur quinzaine, le délai moyen de
 première réponse, la disponibilité de l'Application et la satisfaction du Client.
 
 Les avoirs des articles 6.1 et 6.2 sont la seule compensation due pour un écart de niveau de
@@ -231,11 +259,14 @@ service, sauf faute lourde ou manquement grave ouvrant droit à résiliation (ar
 
 | Prestation | Prix HT |
 |---|---|
-| Abonnement (article 3.1) | **60 € par hectare suivi et par an** |
-| Option capteurs de sol | 9 € par hectare équipé et par an |
-| Option coaching | 20 € par hectare et par an |
+| Abonnement (article 3.1) | **100 € par hectare suivi et par an** |
+| Minimum par contrat | 50 ha suivis, soit 5 000 € HT par an |
+| Option sondes de sol (article 3.2) | Sur devis |
 
-Les prix s'entendent hors taxes ; la TVA en vigueur s'y ajoute. Ils sont fermes pendant la
+Le prix est le même pour tous les Clients, sans réduction selon le volume. Le minimum de 50 ha porte
+sur l'ensemble des exploitations inscrites par le Client, et non sur chaque exploitation.
+
+Les prix s'entendent hors taxes ; la TVA en vigueur s'y ajoute. Ils sont exploitations pendant la
 première période de 12 mois.
 
 **Révision** : les prix peuvent être révisés à chaque renouvellement. Le Prestataire communique les
@@ -244,8 +275,10 @@ dans le délai de l'article 4. À défaut, les prix en cours restent applicables
 
 ## Article 8 - Facturation et paiement
 
-- **Facturation mensuelle** : chaque mois, 1/12 du prix annuel des fermes suivies et des options,
-  soit 5 € HT par hectare et par mois pour l'abonnement.
+- **Facturation en six mensualités** : le prix annuel des exploitations suivies est facturé en six
+  mensualités égales, d'avril à septembre, arrondies à l'euro ; la dernière est ajustée pour que le
+  total corresponde au prix annuel. Pour l'option sondes, le devis fixe l'échéancier.
+- **Entrée en cours d'année** : voir l'article 9.
 - **Facture électronique** : les factures sont émises et reçues sous forme électronique, selon les
   règles de la facturation électronique obligatoire entre entreprises (réception obligatoire depuis
   le 1er septembre 2026, émission obligatoire pour les PME à partir du 1er septembre 2027).
@@ -263,19 +296,33 @@ dans le délai de l'article 4. À défaut, les prix en cours restent applicables
   peut suspendre le Service jusqu'au paiement, sans que cette suspension n'ouvre droit à avoir.
   Pendant la suspension, les Exploitants gardent l'accès en lecture à leurs données.
 
-## Article 9 - Ajout, retrait et changement de fermes
+## Article 9 - Ajout, retrait et changement d'exploitations
 
-- **Ajout** : à tout moment, par une nouvelle Annexe 1. La facturation commence le mois qui suit
-  la signature, au prorata des mois restants jusqu'à l'échéance du contrat.
+- **Prise d'effet et première campagne** : la facturation part du 1er du mois de signature de
+  l'Annexe 1.
+
+| Prise d'effet | Passages restants | Passages garantis | Prix de la première campagne |
+|---|---|---|---|
+| Avril | 12 | 10 | Prix annuel, en 6 mensualités |
+| Mai | 10 | 8 | 10/12 du prix annuel, en 5 mensualités |
+| Juin | 8 | 6 | 8/12, en 4 mensualités |
+| Juillet | 6 | 5 | 6/12, en 3 mensualités |
+| Août | 4 | 3 | 4/12, en 2 mensualités |
+| Septembre | 2 | 1 | 2/12, en 1 mensualité |
+| Octobre à mars | aucun | aucun | Préinscription gratuite, facturation à partir d'avril |
+
+- **Ajout** : à tout moment, par une nouvelle Annexe 1, selon le tableau ci-dessus.
 - **Retrait** : en principe à l'échéance annuelle. En cours d'année, le retrait n'est possible
-  qu'en cas de cessation d'activité, de départ de l'Exploitant de la structure ou de vente des
-  parcelles ; il prend effet à la fin du mois suivant la notification.
+  qu'en cas de cessation d'activité, de départ de l'Exploitant de la structure, de vente ou
+  d'arrachage des parcelles ; il prend effet à la fin du mois suivant la notification.
 - **Arrêt demandé par l'Exploitant** : l'Exploitant peut à tout moment demander l'arrêt de la
-  collecte de ses données (article 10.4). Les vols de sa ferme cessent alors dans les 7 jours. Le
-  prix de la ferme reste dû jusqu'à l'échéance, sauf si le Client inscrit à sa place une autre
-  ferme d'une surface au moins égale, ou si l'arrêt fait suite à un manquement du Prestataire.
-- **Changement de surface** : une variation de plus de 10 % de la surface d'une ferme fait l'objet
-  d'une nouvelle Annexe 1 et d'un ajustement du prix au mois suivant.
+  collecte de ses données (article 10.4). Les passages sur son exploitation cessent alors dans les
+  7 jours. Le prix de l'exploitation reste dû jusqu'à l'échéance, sauf si le Client inscrit à sa
+  place une autre exploitation d'une surface au moins égale, ou si l'arrêt fait suite à un
+  manquement du Prestataire.
+- **Changement de surface** : une variation de plus de 10 % de la surface d'une exploitation
+  (arrachage, plantation, reprise de parcelles) fait l'objet d'une nouvelle Annexe 1 et d'un
+  ajustement du prix au mois suivant.
 
 ## Article 10 - Données
 
@@ -288,21 +335,21 @@ directement ou indirectement (exploitant individuel, associé de GAEC…).
 
 ### 10.1 Maîtrise des données par l'Exploitant
 
-- Les **données de la ferme appartiennent à l'Exploitant**, qui en garde la maîtrise exclusive.
+- Les **données de l'exploitation appartiennent à l'Exploitant**, qui en garde la maîtrise exclusive.
   Il y a accès en permanence dans l'Application.
 - Le Client n'y accède que dans la limite choisie par l'Exploitant dans l'Annexe 1 (aucune donnée,
-  données agrégées de la structure, ou données complètes de la ferme).
-- Le Prestataire n'utilise les données de la ferme que pour fournir le Service (**finalité** :
-  suivi des cultures, alertes, recommandations, bilan). Tout autre usage est interdit.
-- Le Prestataire ne vend ni ne cède les données d'une ferme à un tiers. Il ne les utilise ni pour
+  données agrégées de la structure, ou données complètes de l'exploitation).
+- Le Prestataire n'utilise les données de l'exploitation que pour fournir le Service (**finalité** :
+  suivi de la vigne, alertes, bilan). Tout autre usage est interdit.
+- Le Prestataire ne vend ni ne cède les données d'une exploitation à un tiers. Il ne les utilise ni pour
   spéculer sur les marchés agricoles, ni pour évaluer la capacité de paiement de l'Exploitant.
-- Les seuls tiers qui reçoivent des données de la ferme sont les sous-traitants techniques du
+- Les seuls tiers qui reçoivent des données de l'exploitation sont les sous-traitants techniques du
   Prestataire (hébergeur, télépilotes prestataires), listés à l'Annexe 3, pour le seul besoin du
   Service.
 
 ### 10.2 Amélioration des modèles
 
-Le Prestataire n'utilise les données d'une ferme pour améliorer ses modèles d'IA que si
+Le Prestataire n'utilise les données d'une exploitation pour améliorer ses méthodes d'analyse que si
 l'Exploitant l'a **expressément accepté** dans l'Annexe 1, par une case distincte et facultative,
 et uniquement sous forme de données agrégées et anonymes. Cet accord peut être retiré à tout
 moment, sans effet sur le Service. Les données reçues par le Prestataire en qualité de
@@ -331,7 +378,7 @@ dans les délais de l'article 6.3.
 ### 10.5 Données personnelles
 
 Pour les données personnelles que le Client lui transmet (coordonnées des Exploitants et des
-conseillers), le Prestataire agit comme **sous-traitant** du Client au sens de l'article 28 du
+techniciens), le Prestataire agit comme **sous-traitant** du Client au sens de l'article 28 du
 RGPD, dans les conditions de l'**Annexe 3**. Pour les données qu'il recueille directement auprès
 des Exploitants dans l'Application, il est responsable de traitement et les en informe par une
 notice claire.
@@ -348,7 +395,7 @@ immédiatement le Client et pour la durée strictement nécessaire.
 
 ## Article 11 - Propriété intellectuelle
 
-L'Application, les modèles d'IA, les logiciels, les méthodes et la marque AgriTwin restent la
+L'Application, les méthodes et modèles d'analyse, les logiciels, les méthodes et la marque AgriTwin restent la
 propriété exclusive du Prestataire.
 
 Le Prestataire accorde au Client et à ses Exploitants une **licence d'utilisation** de
@@ -364,13 +411,15 @@ rembourse les sommes payées pour la période non exécutée.
 
 ## Article 12 - Responsabilité et assurances
 
-- Le Prestataire est tenu d'une **obligation de moyens**. Les recommandations sont une aide à la
-  décision : l'Exploitant reste seul responsable de ses choix de conduite, de traitement et de
-  récolte.
+- Le Prestataire est tenu d'une **obligation de moyens** pour l'analyse. Une alerte signale une zone
+  à aller voir : elle ne promet ni un diagnostic ni un rendement. L'Exploitant reste seul responsable
+  de ses choix de conduite du vignoble, de traitement et de vendange, et le Client des conseils
+  donnés par son technicien.
 - Le Prestataire ne répond pas des dommages indirects, ni des conséquences d'une décision prise
-  sur la base d'une recommandation marquée « estimée » ou « simulée » ou d'un niveau de confiance
-  faible. Cette exclusion ne s'applique pas en cas de faute lourde ou dolosive, ni lorsqu'elle
-  prive de sa substance une obligation essentielle du Prestataire.
+  sans vérification sur place, ou sur la base d'une valeur marquée « estimée » ou « simulée » ou
+  d'un niveau de confiance faible. Cette exclusion ne s'applique pas en cas de faute lourde ou
+  dolosive, ni lorsqu'elle prive de sa substance une obligation essentielle du Prestataire.
+
 - Hors dol ou faute lourde, hors dommages corporels et hors manquement aux articles 10 et 15,
   la responsabilité totale du Prestataire pour les dommages directs est **plafonnée au prix annuel
   HT dû par le Client pour la campagne en cours** (surface inscrite × prix à l'hectare), quel que
@@ -385,17 +434,17 @@ rembourse les sommes payées pour la période non exécutée.
   assurance casse du matériel. Les attestations, avec les montants garantis, sont jointes en
   **Annexe 5** et mises à jour chaque année.
 
-## Article 13 - Capteurs de sol (option)
+## Article 13 - Sondes de sol (option)
 
 - Les sondes restent la **propriété du Prestataire**. Il les installe, les entretient et remplace
   une sonde en panne dans un délai de 10 jours ouvrés.
-- Une sonde détruite par l'Exploitant (travaux du sol, bétail) est remplacée aux frais du Client au
-  prix de 350 € HT, sauf si l'Exploitant a respecté le balisage prévu.
+- Une sonde détruite par l'Exploitant (travail du sol, passage d'engins) est remplacée aux frais du
+  Client au prix fixé dans le devis, sauf si l'Exploitant a respecté le balisage prévu.
 - À la fin du contrat ou de l'option, le Prestataire reprend les sondes dans les 30 jours.
 
 ## Article 14 - Sous-traitance
 
-Le Prestataire peut confier les vols à des télépilotes prestataires enregistrés, certifiés et
+Le Prestataire peut confier des passages à des télépilotes prestataires enregistrés, certifiés et
 assurés, sous sa responsabilité. Il reste seul interlocuteur du Client et répond de leurs actes
 comme des siens. Ces télépilotes sont tenus aux mêmes obligations de confidentialité et de
 protection des données que le Prestataire.
@@ -449,7 +498,7 @@ télépilote du Prestataire ayant travaillé sur le Service, sauf accord écrit 
 ## Article 20 - Références
 
 Le Client autorise le Prestataire à citer son nom et son logo comme référence commerciale, sans
-révéler de données de ferme, sauf refus écrit du Client.
+révéler de données d'exploitation, sauf refus écrit du Client.
 
 ## Article 21 - Dispositions générales
 
@@ -503,18 +552,18 @@ Fait à ...................., le ...................., en deux exemplaires origi
 
 ---
 
-## Annexe 1 - Fiche ferme et conditions d'utilisation des données (une par exploitation)
+## Annexe 1 - Fiche d'exploitation et conditions d'utilisation des données (une par exploitation)
 
 | Rubrique | Contenu |
 |---|---|
 | Exploitant | Nom, raison sociale, SIRET, adresse, téléphone, e-mail : .................... |
-| Parcelles suivies | Références cadastrales ou îlots PAC, cultures, surface (ha) : .................... |
+| Parcelles suivies | Îlots PAC ou références cadastrales, cépage, surface (ha), parcelles d'au moins 1 ha : .................... |
 | Surface totale suivie | .................... ha |
 | Points de décollage autorisés | .................... |
-| Zones sensibles | Animaux, lignes électriques, habitations, zones réglementées : .................... |
-| Options | Capteurs de sol : ☐ oui ☐ non ; coaching : ☐ oui ☐ non |
+| Zones sensibles | Lignes électriques, habitations, zones réglementées, périodes de travail dans les rangs : .................... |
+| Option | Sondes de sol (sur devis) : ☐ oui ☐ non |
 | Accès du Client aux données | ☐ aucune ☐ agrégées ☐ complètes |
-| Usage anonyme pour améliorer les modèles | ☐ j'accepte ☐ je refuse (sans effet sur le Service) |
+| Usage anonyme pour améliorer l'analyse | ☐ j'accepte ☐ je refuse (sans effet sur le Service) |
 | Date de début du suivi | .................... |
 
 L'Exploitant reconnaît avoir reçu la notice sur ses données : données collectées (images, indices,
@@ -527,12 +576,13 @@ Signatures : l'Exploitant (autorisation de survol et choix sur ses données), le
 
 ## Annexe 2 - Bon de commande des options
 
-Option, fermes concernées, surface, prix HT, date de début, signature du Client.
+Option sondes de sol : exploitations et parcelles concernées, nombre de sondes, prix HT du devis,
+échéancier, date de début, signature du Client.
 
 ## Annexe 3 - Accord de traitement des données personnelles (article 28 du RGPD)
 
 À joindre : objet et durée du traitement, nature des données (identité et coordonnées des
-Exploitants et conseillers), finalité (exécution du Service), obligations du sous-traitant
+Exploitants et techniciens), finalité (exécution du Service), obligations du sous-traitant
 (confidentialité, sécurité, aide au Client pour les droits des personnes, notification des
 violations sous 48 h, sort des données en fin de contrat), liste des sous-traitants ultérieurs
 (hébergeur : ...................., télépilotes prestataires), lieu d'hébergement (Union européenne).
@@ -552,12 +602,12 @@ montant garanti par sinistre : .................... €), responsabilité civile
 | Traitement | Données | Finalité | Base légale (RGPD, art. 6) | Rôle du Prestataire | Rôle du Client | Destinataires | Conservation |
 |---|---|---|---|---|---|---|---|
 | Gestion du contrat et facturation | Coordonnées des représentants du Client, contrats, factures | Exécuter et facturer le contrat | Intérêt légitime (relation commerciale) ; obligation légale (comptabilité) | Responsable de traitement | Responsable de traitement distinct pour sa propre gestion | Expert-comptable, hébergeur | Durée du contrat, puis archivage pendant la prescription ; factures et pièces comptables 10 ans après la clôture de l'exercice |
-| Inscription des fermes | Coordonnées des Exploitants et conseillers transmises par le Client | Ouvrir le suivi des fermes inscrites | Celle du Client (il la documente) | Sous-traitant du Client (Annexe 3) | Responsable de traitement | Hébergeur | Durée du contrat |
+| Inscription des exploitations | Coordonnées des Exploitants et techniciens transmises par le Client | Ouvrir le suivi des exploitations inscrites | Celle du Client (il la documente) | Sous-traitant du Client (Annexe 3) | Responsable de traitement | Hébergeur | Durée du contrat |
 | Comptes de l'Application | Identifiants, journal des connexions | Donner accès, sécuriser | Exécution du contrat si la personne y est partie ; sinon intérêt légitime, après mise en balance documentée | Responsable de traitement | Aucun | Hébergeur | Durée du compte ; journaux 1 an |
-| Vols et images | Images multispectrales, géolocalisation des parcelles, date des vols | Suivi des cultures, alertes, jumeau numérique | Exécution du contrat si la personne y est partie ; sinon intérêt légitime, après mise en balance documentée | Responsable de traitement | Aucun | Télépilotes prestataires, hébergeur | Images brutes 3 ans ; jumeau numérique : contrat + 1 an |
-| Accès du Client aux résultats | Résultats de la ferme, selon le choix de l'Annexe 1 | Pilotage par la structure | Consentement de l'Exploitant (Annexe 1), retirable | Responsable de traitement | Destinataire, responsable de son propre usage | Client | Tant que l'accord n'est pas retiré |
+| Passages et images | Images multispectrales, géolocalisation des parcelles, date des passages | Suivi de la vigne, alertes, jumeau numérique | Exécution du contrat si la personne y est partie ; sinon intérêt légitime, après mise en balance documentée | Responsable de traitement | Aucun | Télépilotes prestataires, hébergeur | Images brutes 3 ans ; jumeau numérique : contrat + 1 an |
+| Accès du Client aux résultats | Résultats de l'exploitation, selon le choix de l'Annexe 1 | Pilotage par la structure | Consentement de l'Exploitant (Annexe 1), retirable | Responsable de traitement | Destinataire, responsable de son propre usage | Client | Tant que l'accord n'est pas retiré |
 | Préparation des données d'entraînement | Images et résultats sélectionnés, puis agrégés et anonymisés | Préparer l'amélioration des modèles | Consentement distinct et facultatif (Annexe 1), retirable à tout moment | Responsable de traitement | Aucun | Aucun | Copies de travail jusqu'à l'anonymisation ou au retrait du consentement, au premier des deux |
-| Entraînement des modèles | Données agrégées et réellement anonymisées | Entraîner les modèles d'IA | Hors RGPD (données anonymes) ; un retrait ne peut plus viser une contribution déjà anonymisée | - | Aucun | Aucun | Durée de vie du modèle |
+| Amélioration de l'analyse | Données agrégées et réellement anonymisées | Régler les seuils et les méthodes d'analyse | Hors RGPD (données anonymes) ; un retrait ne peut plus viser une contribution déjà anonymisée | - | Aucun | Aucun | Durée de vie du modèle |
 | Support (SAV) | Demandes, échanges, pièces jointes | Répondre aux demandes | Exécution du contrat si la personne y est partie ; sinon intérêt légitime | Responsable de traitement | Aucun | Aucun | 3 ans après la clôture de la demande |
 
 Les durées sont à confirmer avec le registre des traitements du Prestataire. Les sous-traitants
